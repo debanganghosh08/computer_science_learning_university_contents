@@ -538,7 +538,9 @@
    "credits": 4,
    "prerequisites": [
     "FND111",
-    "FND104"
+    "FND104",
+    "FND105",
+    "FND106"
    ],
    "major": null,
    "kind": "course",
@@ -672,7 +674,9 @@
    "semester": 6,
    "credits": 4,
    "prerequisites": [
-    "CS201"
+    "CS201",
+    "FND112",
+    "FND106"
    ],
    "major": null,
    "kind": "course",
@@ -725,13 +729,13 @@
    "year": 5,
    "semester": 9,
    "credits": 4,
-   "prerequisites": [
-    "RES501"
-   ],
+   "prerequisites": [],
    "major": null,
    "kind": "course",
    "path": "05_shared_years_3_to_5/RES502_reading_reproducing_and_extending_papers",
-   "corequisites": []
+   "corequisites": [
+    "RES501"
+   ]
   },
   {
    "code": "THS501",
@@ -739,13 +743,13 @@
    "year": 5,
    "semester": 9,
    "credits": 4,
-   "prerequisites": [
-    "RES501"
-   ],
+   "prerequisites": [],
    "major": null,
    "kind": "course",
    "path": "05_shared_years_3_to_5/THS501_thesis_or_capstone_i",
-   "corequisites": []
+   "corequisites": [
+    "RES501"
+   ]
   },
   {
    "code": "THS502",
@@ -832,7 +836,8 @@
    "prerequisites": [
     "CS201",
     "CS212",
-    "CS216"
+    "CS216",
+    "FND113"
    ],
    "major": "CSG",
    "kind": "course",
@@ -984,7 +989,10 @@
    "major": "SWE",
    "kind": "course",
    "path": "03_majors/software_engineering/year_3/SWE304_ai_assisted_software_engineering_agents",
-   "corequisites": []
+   "corequisites": [],
+   "recommended": [
+    "CS216"
+   ]
   },
   {
    "code": "SWE305",
@@ -1008,12 +1016,17 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "SWE301"
+    "SWE301",
+    "CS211",
+    "CS212"
    ],
    "major": "SWE",
    "kind": "course",
    "path": "03_majors/software_engineering/year_4/SWE401_large_scale_system_design",
-   "corequisites": []
+   "corequisites": [],
+   "recommended": [
+    "SWE305"
+   ]
   },
   {
    "code": "SWE402",
@@ -1041,7 +1054,10 @@
    "major": "SWE",
    "kind": "course",
    "path": "03_majors/software_engineering/year_4/SWE403_reliability_observability_and_incident",
-   "corequisites": []
+   "corequisites": [],
+   "recommended": [
+    "SWE305"
+   ]
   },
   {
    "code": "SWE404",
@@ -1065,7 +1081,8 @@
    "credits": 4,
    "prerequisites": [
     "SWE401",
-    "SWE403"
+    "SWE403",
+    "SWE402"
    ],
    "major": "SWE",
    "kind": "course",
@@ -1080,7 +1097,9 @@
    "credits": 4,
    "prerequisites": [
     "CS211",
-    "CS212"
+    "CS212",
+    "FND114",
+    "FND115"
    ],
    "major": "BE",
    "kind": "course",
@@ -1140,7 +1159,8 @@
    "credits": 4,
    "prerequisites": [
     "CS211",
-    "CS212"
+    "CS212",
+    "CS213"
    ],
    "major": "BE",
    "kind": "course",
@@ -1154,7 +1174,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "BE301"
+    "BE301",
+    "BE305"
    ],
    "major": "BE",
    "kind": "course",
@@ -1196,12 +1217,16 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "BE304"
+    "BE304",
+    "BE305"
    ],
    "major": "BE",
    "kind": "course",
    "path": "03_majors/backend_engineering/year_4/BE404_microservices_service_mesh_and_platform_apis",
-   "corequisites": []
+   "corequisites": [],
+   "recommended": [
+    "CLD303"
+   ]
   },
   {
    "code": "BE501",
@@ -1226,7 +1251,8 @@
    "credits": 4,
    "prerequisites": [
     "FND114",
-    "CS205"
+    "CS205",
+    "FND111"
    ],
    "major": "FE",
    "kind": "course",
@@ -1300,12 +1326,17 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "FE301"
+    "FE301",
+    "FE302",
+    "FE304"
    ],
    "major": "FE",
    "kind": "course",
    "path": "03_majors/frontend_engineering/year_4/FE401_full_stack_frameworks_rendering_data_fetching",
-   "corequisites": []
+   "corequisites": [],
+   "recommended": [
+    "FE305"
+   ]
   },
   {
    "code": "FE402",
@@ -1314,7 +1345,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "FE302"
+    "FE302",
+    "FE304"
    ],
    "major": "FE",
    "kind": "course",
@@ -1328,7 +1360,9 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "FE303"
+    "FE303",
+    "FE301",
+    "FE302"
    ],
    "major": "FE",
    "kind": "course",
@@ -1342,7 +1376,10 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "FE304"
+    "FE304",
+    "FE302",
+    "FE303",
+    "FE401"
    ],
    "major": "FE",
    "kind": "course",
@@ -1445,13 +1482,17 @@
    "year": 4,
    "semester": 7,
    "credits": 4,
-   "prerequisites": [
-    "MOB301"
-   ],
+   "prerequisites": [],
    "major": "MOB",
    "kind": "course",
    "path": "03_majors/mobile_engineering/year_4/MOB401_mobile_performance_security_and_release",
-   "corequisites": []
+   "corequisites": [],
+   "one_of": [
+    [
+     "MOB301",
+     "MOB302"
+    ]
+   ]
   },
   {
    "code": "MOB402",
@@ -1459,13 +1500,17 @@
    "year": 4,
    "semester": 7,
    "credits": 4,
-   "prerequisites": [
-    "MOB302"
-   ],
+   "prerequisites": [],
    "major": "MOB",
    "kind": "course",
    "path": "03_majors/mobile_engineering/year_4/MOB402_on_device_ai_for_mobile",
-   "corequisites": []
+   "corequisites": [],
+   "one_of": [
+    [
+     "MOB301",
+     "MOB302"
+    ]
+   ]
   },
   {
    "code": "MOB403",
@@ -1474,7 +1519,9 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "MOB303"
+    "MOB303",
+    "MOB304",
+    "MOB305"
    ],
    "major": "MOB",
    "kind": "course",
@@ -1518,7 +1565,8 @@
    "credits": 4,
    "prerequisites": [
     "CS215",
-    "CS212"
+    "CS212",
+    "CS213"
    ],
    "major": "CLD",
    "kind": "course",
@@ -1592,7 +1640,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "CLD301"
+    "CLD301",
+    "CLD302"
    ],
    "major": "CLD",
    "kind": "course",
@@ -1634,7 +1683,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "CLD304"
+    "CLD304",
+    "CLD303"
    ],
    "major": "CLD",
    "kind": "course",
@@ -1664,7 +1714,8 @@
    "credits": 4,
    "prerequisites": [
     "CS215",
-    "CS203"
+    "CS203",
+    "CS213"
    ],
    "major": "OPS",
    "kind": "course",
@@ -1709,7 +1760,8 @@
    "credits": 4,
    "prerequisites": [
     "CS215",
-    "CS203"
+    "CS203",
+    "OPS303"
    ],
    "major": "OPS",
    "kind": "course",
@@ -1752,7 +1804,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "OPS302"
+    "OPS302",
+    "CS212"
    ],
    "major": "OPS",
    "kind": "course",
@@ -1893,7 +1946,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "SEC302"
+    "SEC302",
+    "SEC304"
    ],
    "major": "SEC",
    "kind": "course",
@@ -1907,7 +1961,9 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "SEC303"
+    "SEC303",
+    "SEC304",
+    "CS202"
    ],
    "major": "SEC",
    "kind": "course",
@@ -1921,12 +1977,16 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "SEC304"
+    "SEC304",
+    "SEC302"
    ],
    "major": "SEC",
    "kind": "course",
    "path": "03_majors/cybersecurity_defense/year_4/SEC404_ai_in_security_operations",
-   "corequisites": []
+   "corequisites": [],
+   "recommended": [
+    "CS214"
+   ]
   },
   {
    "code": "SEC501",
@@ -1936,7 +1996,8 @@
    "credits": 4,
    "prerequisites": [
     "SEC401",
-    "SEC403"
+    "SEC403",
+    "SEC402"
    ],
    "major": "SEC",
    "kind": "course",
@@ -2180,7 +2241,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "SAR302"
+    "SAR302",
+    "SAR303"
    ],
    "major": "SAR",
    "kind": "course",
@@ -2194,7 +2256,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "SAR303"
+    "SAR303",
+    "SAR302"
    ],
    "major": "SAR",
    "kind": "course",
@@ -2208,7 +2271,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "SAR304"
+    "SAR304",
+    "SAR301"
    ],
    "major": "SAR",
    "kind": "course",
@@ -2283,7 +2347,8 @@
    "credits": 4,
    "prerequisites": [
     "FND115",
-    "FND116"
+    "FND116",
+    "DAN301"
    ],
    "major": "DAN",
    "kind": "course",
@@ -2340,7 +2405,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "DAN303"
+    "DAN303",
+    "DAN305"
    ],
    "major": "DAN",
    "kind": "course",
@@ -2414,7 +2480,8 @@
    "credits": 4,
    "prerequisites": [
     "CS214",
-    "FND116"
+    "FND116",
+    "FND115"
    ],
    "major": "DSC",
    "kind": "course",
@@ -2429,7 +2496,8 @@
    "credits": 4,
    "prerequisites": [
     "CS214",
-    "FND116"
+    "FND116",
+    "DSC301"
    ],
    "major": "DSC",
    "kind": "course",
@@ -2486,7 +2554,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "DSC303"
+    "DSC303",
+    "DSC305"
    ],
    "major": "DSC",
    "kind": "course",
@@ -2500,7 +2569,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "DSC304"
+    "DSC304",
+    "DSC305"
    ],
    "major": "DSC",
    "kind": "course",
@@ -2515,7 +2585,9 @@
    "credits": 4,
    "prerequisites": [
     "DSC401",
-    "DSC403"
+    "DSC403",
+    "DSC301",
+    "DSC304"
    ],
    "major": "DSC",
    "kind": "course",
@@ -2750,7 +2822,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "MLE301"
+    "MLE301",
+    "MLE303"
    ],
    "major": "MLE",
    "kind": "course",
@@ -2764,7 +2837,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "MLE302"
+    "MLE302",
+    "CS214"
    ],
    "major": "MLE",
    "kind": "course",
@@ -2822,7 +2896,8 @@
    "credits": 4,
    "prerequisites": [
     "CS214",
-    "CS206"
+    "CS206",
+    "FND113"
    ],
    "major": "DLR",
    "kind": "course",
@@ -2896,7 +2971,9 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "DLR301"
+    "DLR301",
+    "DLR303",
+    "DLR304"
    ],
    "major": "DLR",
    "kind": "course",
@@ -2910,7 +2987,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "DLR302"
+    "DLR302",
+    "DLR303"
    ],
    "major": "DLR",
    "kind": "course",
@@ -2924,7 +3002,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "DLR303"
+    "DLR303",
+    "DLR301"
    ],
    "major": "DLR",
    "kind": "course",
@@ -2938,7 +3017,8 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "DLR304"
+    "DLR304",
+    "CS202"
    ],
    "major": "DLR",
    "kind": "course",
@@ -3013,12 +3093,16 @@
    "credits": 4,
    "prerequisites": [
     "CS214",
-    "CS205"
+    "CS205",
+    "AIE301"
    ],
    "major": "AIE",
    "kind": "course",
    "path": "03_majors/ai_engineering/year_3/AIE304_tool_use_and_ai_agents_loops_harnesses_memory",
-   "corequisites": []
+   "corequisites": [],
+   "recommended": [
+    "CS216"
+   ]
   },
   {
    "code": "AIE305",
@@ -3028,7 +3112,8 @@
    "credits": 4,
    "prerequisites": [
     "CS214",
-    "CS205"
+    "CS205",
+    "AIE301"
    ],
    "major": "AIE",
    "kind": "course",
@@ -3164,7 +3249,9 @@
    "major": "FDE",
    "kind": "course",
    "path": "03_majors/forward_deployed_engineering/year_3/FDE304_deploying_ai_in_the_enterprise",
-   "corequisites": []
+   "corequisites": [
+    "AIE305"
+   ]
   },
   {
    "code": "FDE305",
@@ -3202,7 +3289,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "FDE302"
+    "FDE302",
+    "FDE303"
    ],
    "major": "FDE",
    "kind": "course",
@@ -3230,7 +3318,9 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "FDE304"
+    "FDE304",
+    "FDE401",
+    "FDE402"
    ],
    "major": "FDE",
    "kind": "course",
@@ -3278,7 +3368,9 @@
    "major": "EMB",
    "kind": "course",
    "path": "03_majors/embedded_systems_iot/year_3/EMB302_real_time_operating_systems",
-   "corequisites": []
+   "corequisites": [
+    "EMB301"
+   ]
   },
   {
    "code": "EMB303",
@@ -3329,7 +3421,8 @@
    "semester": 7,
    "credits": 4,
    "prerequisites": [
-    "EMB301"
+    "EMB301",
+    "CS214"
    ],
    "major": "EMB",
    "kind": "course",
@@ -3357,7 +3450,9 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "EMB303"
+    "EMB303",
+    "EMB302",
+    "EMB305"
    ],
    "major": "EMB",
    "kind": "course",
@@ -3371,7 +3466,9 @@
    "semester": 8,
    "credits": 4,
    "prerequisites": [
-    "EMB304"
+    "EMB304",
+    "EMB301",
+    "EMB303"
    ],
    "major": "EMB",
    "kind": "course",
@@ -3794,7 +3891,9 @@
    "path": "04_overlaps/OV04_mlops_ml_platform/OV04A_ml_platform_engineering",
    "corequisites": [
     "MLE401",
-    "OPS401",
+    "OPS401"
+   ],
+   "recommended": [
     "CLD404"
    ]
   },
@@ -3831,7 +3930,8 @@
    "major": "OV05",
    "kind": "course",
    "path": "04_overlaps/OV05_ai_security_safety/OV05A_securing_llm_applications_and_agents",
-   "corequisites": [
+   "corequisites": [],
+   "recommended": [
     "SAR403"
    ]
   },
@@ -3898,7 +3998,8 @@
    "major": "OV07",
    "kind": "course",
    "path": "04_overlaps/OV07_privacy_engineering/OV07A_privacy_by_design_and_privacy_enhancing",
-   "corequisites": [
+   "corequisites": [],
+   "recommended": [
     "DEN404"
    ]
   },
@@ -3934,7 +4035,8 @@
    "major": "OV08",
    "kind": "course",
    "path": "04_overlaps/OV08_full_stack_ai_product_engineering/OV08A_shipping_ai_features_end_to_end",
-   "corequisites": [
+   "corequisites": [],
+   "recommended": [
     "FE403",
     "BE403",
     "AIE404"
@@ -3974,7 +4076,9 @@
    "kind": "course",
    "path": "04_overlaps/OV09_edge_ai_secure_iot/OV09A_deploying_models_on_edge_devices",
    "corequisites": [
-    "EMB401",
+    "EMB401"
+   ],
+   "recommended": [
     "MLE404"
    ]
   },
@@ -4077,7 +4181,9 @@
    "kind": "course",
    "path": "04_overlaps/OV12_agent_infrastructure_platform/OV12A_running_agents_in_production_sandboxes_durable",
    "corequisites": [
-    "AIE401",
+    "AIE401"
+   ],
+   "recommended": [
     "OPS403"
    ]
   },

@@ -29,9 +29,12 @@ def link(c):
 
 
 def row(c):
-    pre = ', '.join(c['prerequisites']) or 'none'
+    parts = list(c['prerequisites']) + [' or '.join(g) for g in c.get('one_of', [])]
+    pre = ', '.join(parts) or 'none'
     if c.get('corequisites'):
         pre += ' (with ' + ', '.join(c['corequisites']) + ' alongside)'
+    if c.get('recommended'):
+        pre += '; recommended: ' + ', '.join(c['recommended'])
     return f"| {link(c)} | {c['title']} | {c['year']} · {c['semester']} | {c['credits']} | {pre} |"
 
 
@@ -52,7 +55,10 @@ def build_catalog(cat):
                 ('Shared courses in Years 3–5 (every major)', [c for c in core if c['year'] >= 3])]
     for title, rows in sections:
         out += [f'## {title}', '', HEAD] + [row(c) for c in rows] + ['']
-    out += ['## Majors', '']
+    out += ['## Majors', '',
+            '**Electives:** any Year-3 (300-level) course of another major counts as an elective in your own major, '
+            'as long as you meet its prerequisites. Overlap specializations (below) are the structured way to combine two majors.',
+            '']
     for m in cat['majors']:
         rows = by.get(m['code'], [])
         readme = m['path'] + '/README.md'
