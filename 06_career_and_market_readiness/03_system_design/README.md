@@ -4,12 +4,12 @@ This section is the interview-and-practice layer on top of the system design cou
 
 | You need first | Where it is taught |
 |---|---|
-| Replication, consensus, clocks, partial failure | [CS212 · Distributed Systems I](../../02_year_2_core_computer_science/semester_4/CS212_distributed_systems_i/README.md) |
-| Storage engines, indexes, transactions | [CS211 · Database Systems Internals](../../02_year_2_core_computer_science/semester_4/CS211_database_systems_internals/README.md) |
-| The full design method, Indian and global case studies | [SWE401 · Large-Scale System Design](../../03_majors/software_engineering/year_4/SWE401_large_scale_system_design/README.md) |
-| Caching, sharding, load balancing, overload, capacity | [BE402 · Scalability and Performance](../../03_majors/backend_engineering/year_4/BE402_scalability_and_performance_caching_sharding/README.md) |
-| ML system design (labels, features, serving, evaluation) | [MLE302 · Machine Learning System Design](../../03_majors/machine_learning_engineering/year_3/MLE302_machine_learning_system_design/README.md) |
-| Classes, interfaces and design patterns (for LLD) | [SWE301 · Software Architecture and Design Patterns](../../03_majors/software_engineering/year_3/SWE301_software_architecture_and_design_patterns/README.md) |
+| Replication, consensus, clocks, partial failure | [CS212 Â· Distributed Systems I](../../02_year_2_core_computer_science/semester_4/CS212_distributed_systems_i/README.md) |
+| Storage engines, indexes, transactions | [CS211 Â· Database Systems Internals](../../02_year_2_core_computer_science/semester_4/CS211_database_systems_internals/README.md) |
+| The full design method, Indian and global case studies | [SWE401 Â· Large-Scale System Design](../../03_majors/software_engineering/year_4/SWE401_large_scale_system_design/README.md) |
+| Caching, sharding, load balancing, overload, capacity | [BE402 Â· Scalability and Performance](../../03_majors/backend_engineering/year_4/BE402_scalability_and_performance_caching_sharding/README.md) |
+| ML system design (labels, features, serving, evaluation) | [MLE302 Â· Machine Learning System Design](../../03_majors/machine_learning_engineering/year_3/MLE302_machine_learning_system_design/README.md) |
+| Classes, interfaces and design patterns (for LLD) | [SWE301 Â· Software Architecture and Design Patterns](../../03_majors/software_engineering/year_3/SWE301_software_architecture_and_design_patterns/README.md) |
 
 ## What is in this folder
 
@@ -17,7 +17,7 @@ This section is the interview-and-practice layer on top of the system design cou
 |---|---|
 | [building_blocks.md](building_blocks.md) | The 17 components you will reach for, each with when, why, trade-offs and real numbers; the latency table with its sources |
 | [estimation.md](estimation.md) | The back-of-the-envelope method and 6 worked examples (QPS, storage, bandwidth, cache size, concurrency, GPU and token cost) |
-| [case_studies/](#the-16-case-studies) | 16 complete high-level designs, each with requirements, estimates, API, data model, a diagram, deep dives, failure modes, trade-offs, evolution and level expectations |
+| [case_studies/](#3-the-16-case-studies) | 16 complete high-level designs, each with requirements, estimates, API, data model, a diagram, deep dives, failure modes, trade-offs, evolution and level expectations |
 | [lld/](lld/README.md) | 8 low-level design problems with class diagrams, patterns and tested Python skeletons |
 | [review_checklist.md](review_checklist.md) | A self-review checklist and the 25 most common design-interview mistakes |
 
@@ -27,7 +27,7 @@ This section is the interview-and-practice layer on top of the system design cou
 
 ### 1.1 What a design round is
 
-A system design round gives you an open prompt ("design a ride-hailing dispatch system") and 45–60 minutes. There is no single right answer. The interviewer watches how you turn ambiguity into requirements, whether your numbers are in the right order of magnitude, whether each component is justified by an access pattern, and whether you can go deep on the part that is hard. Most companies run it alongside coding rounds; a design round usually decides your level more than your hire/no-hire.
+A system design round gives you an open prompt ("design a ride-hailing dispatch system") and 45â€“60 minutes. There is no single right answer. The interviewer watches how you turn ambiguity into requirements, whether your numbers are in the right order of magnitude, whether each component is justified by an access pattern, and whether you can go deep on the part that is hard. Most companies run it alongside coding rounds; a design round usually decides your level more than your hire/no-hire.
 
 ### 1.2 By level
 
@@ -35,9 +35,9 @@ Formats differ by company and change often, so confirm the loop with your recrui
 
 | Level | Typical design rounds | What "good" looks like | What sinks candidates |
 |---|---|---|---|
-| **New grad / intern** (L2 → L3) | Often none. Where present: one LLD or object-oriented design round, or a "light" HLD (URL shortener, rate limiter) | Clean classes and interfaces; a correct single-server design; knows what a cache, index, queue and load balancer are for; asks clarifying questions | Jumping to Kafka and microservices for a problem that fits on one machine; no data model |
-| **SDE-2 / mid** (L3) | One HLD round, sometimes one LLD round | Full framework in time; estimates within 10×; correct storage choice from access patterns; one solid deep dive (cache invalidation, sharding key, idempotency) | Components with no reason; no numbers; hand-waving at "eventual consistency" |
-| **Senior** (L3 → L4) | One or two HLD rounds, often one with a product or domain flavour; ML/AI design for ML/AI roles | Drives the conversation; picks the hardest part and goes deep unprompted; failure modes, hot keys, multi-region, cost; states trade-offs with numbers | Breadth without depth; never says "this is what breaks first" |
+| **New grad / intern** (L2 â†’ L3) | Often none. Where present: one LLD or object-oriented design round, or a "light" HLD (URL shortener, rate limiter) | Clean classes and interfaces; a correct single-server design; knows what a cache, index, queue and load balancer are for; asks clarifying questions | Jumping to Kafka and microservices for a problem that fits on one machine; no data model |
+| **SDE-2 / mid** (L3) | One HLD round, sometimes one LLD round | Full framework in time; estimates within 10Ã—; correct storage choice from access patterns; one solid deep dive (cache invalidation, sharding key, idempotency) | Components with no reason; no numbers; hand-waving at "eventual consistency" |
+| **Senior** (L3 â†’ L4) | One or two HLD rounds, often one with a product or domain flavour; ML/AI design for ML/AI roles | Drives the conversation; picks the hardest part and goes deep unprompted; failure modes, hot keys, multi-region, cost; states trade-offs with numbers | Breadth without depth; never says "this is what breaks first" |
 | **Staff+** (L4) | Design rounds plus a "past project deep dive" or architecture review | Frames the problem as a business and organisational choice; migration paths from the current system; blast radius, cells, operability; knows when *not* to build | Designing a greenfield system when the prompt was about evolving an existing one; ignoring teams, rollout and cost |
 
 ### 1.3 HLD and LLD
@@ -50,11 +50,11 @@ Formats differ by company and change often, so confirm the loop with your recrui
 | Output | Box-and-arrow diagram, API, data model, deep dives | Class diagram and runnable code |
 | Who gets it most | SDE-2 and above | New grads, SDE-1/2, and in Indian product companies frequently at all levels (analysis) |
 
-This folder covers both: [case_studies/](#the-16-case-studies) for HLD, [lld/](lld/README.md) for LLD.
+This folder covers both: [case_studies/](#3-the-16-case-studies) for HLD, [lld/](lld/README.md) for LLD.
 
 ### 1.4 ML and AI system design
 
-ML engineering loops add an ML system design round. Chip Huyen's *Machine Learning Interviews* says of these questions: "Almost all companies I've talked to ask at least a question of this type" ([source](https://huyenchip.com/ml-interviews-book/)). The structure differs from backend HLD: problem framing → metrics → data and labels → features → model → serving → evaluation → monitoring. [MLE302](../../03_majors/machine_learning_engineering/year_3/MLE302_machine_learning_system_design/README.md) teaches it in full.
+ML engineering loops add an ML system design round. Chip Huyen's *Machine Learning Interviews* says of these questions: "Almost all companies I've talked to ask at least a question of this type" ([source](https://huyenchip.com/ml-interviews-book/)). The structure differs from backend HLD: problem framing â†’ metrics â†’ data and labels â†’ features â†’ model â†’ serving â†’ evaluation â†’ monitoring. [MLE302](../../03_majors/machine_learning_engineering/year_3/MLE302_machine_learning_system_design/README.md) teaches it in full.
 
 Since 2024, AI-product prompts have joined the classic list: retrieval-augmented assistants, agent platforms and LLM inference serving. They test the same fundamentals (queues, caches, idempotency, isolation) plus new ones: token budgets, GPU memory, evaluation, and permission boundaries for tools. Case studies [14](case_studies/14_rag_enterprise_assistant.md), [15](case_studies/15_ai_agent_platform.md) and [16](case_studies/16_llm_inference_serving.md) cover them.
 
@@ -64,7 +64,7 @@ Since 2024, AI-product prompts have joined the classic list: retrieval-augmented
 
 - **Some interviews now require AI.** Canva "now expect[s] Backend, Machine Learning and Frontend engineering candidates to use AI tools" in interviews and assesses whether candidates can "identify and fix issues in AI-generated code" ([Canva Engineering, 11 Jun 2025](https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/)).
 - **Meta began allowing an AI assistant in some coding interviews**, saying it is "more representative of the developer environment that our future employees will work in" ([404 Media, 29 Jul 2025](https://www.404media.co/meta-is-going-to-let-job-candidates-use-ai-during-coding-tests/)). The report does not say whether design rounds changed.
-- **Others forbid it.** Anthropic's candidate guidance says live interviews are "all you–no AI assistance unless we indicate otherwise" ([Anthropic](https://www.anthropic.com/candidate-ai-guidance)).
+- **Others forbid it.** Anthropic's candidate guidance says live interviews are "all youâ€“no AI assistance unless we indicate otherwise" ([Anthropic](https://www.anthropic.com/candidate-ai-guidance)).
 - **Cheating pressure is pushing some rounds back on site.** CNBC reported that Google's CEO suggested in a February 2025 town hall that "some fraction of the interviews" be in person, in a story about AI tools used to cheat in remote interviews ([CNBC, 9 Mar 2025](https://www.cnbc.com/2025/03/09/google-ai-interview-coder-cheat.html)).
 
 **Analysis (what this means for you):**
@@ -88,15 +88,15 @@ flowchart LR
 
 | Step | Produce | Questions to ask | Minutes (45 / 60) |
 |---|---|---|---|
-| **1 · Requirements** | 3–5 functional requirements; non-functional targets (availability, latency p99, durability, consistency, freshness); explicit non-goals | Who are the users? What are the top 3 actions? Read/write ratio? What must never happen (double charge, double booking)? Any regulatory constraint (data residency, payment rules)? | 5 / 7 |
-| **2 · Estimates** | Peak QPS for reads and writes, storage per year, bandwidth, hot-set size; one line each | What is daily volume? What is the peak factor and why (festival sale, 10:00 ticket opening, match end)? | 4 / 5 |
-| **3 · API** | 3–6 endpoints or RPCs with request, response, idempotency and pagination | Sync or async? Who retries? What does the client see on timeout? | 4 / 5 |
-| **4 · Data model** | Entities, keys, the access-pattern table (query → key → store) | Which query is hottest? Which needs a transaction? What is the partition key? | 4 / 6 |
-| **5 · High-level design** | One diagram: clients, edge, services, stores, queues, with the read and write paths traced | Which path is latency-critical? Which can be asynchronous? | 8 / 10 |
-| **6 · Deep dives** | 1–3 hard parts in detail (chosen by you, or by the interviewer) | What is the hardest problem here? Usually: hot keys, ordering, consistency, idempotency, fan-out, real-time location | 12 / 15 |
-| **7 · Bottlenecks and failures** | What breaks first at 10× load; what happens when each dependency is slow or down | Single points of failure? Retry storms? Region loss? | 4 / 6 |
-| **8 · Trade-offs** | 2–3 decisions with the rejected alternative and the reason | What did you give up? When would you choose differently? | 2 / 3 |
-| **9 · Evolution** | v1 (small team, one region) → v2 → v3; what you would measure before each step | What is the simplest thing that works today? What triggers the next step? | 2 / 3 |
+| **1 Â· Requirements** | 3â€“5 functional requirements; non-functional targets (availability, latency p99, durability, consistency, freshness); explicit non-goals | Who are the users? What are the top 3 actions? Read/write ratio? What must never happen (double charge, double booking)? Any regulatory constraint (data residency, payment rules)? | 5 / 7 |
+| **2 Â· Estimates** | Peak QPS for reads and writes, storage per year, bandwidth, hot-set size; one line each | What is daily volume? What is the peak factor and why (festival sale, 10:00 ticket opening, match end)? | 4 / 5 |
+| **3 Â· API** | 3â€“6 endpoints or RPCs with request, response, idempotency and pagination | Sync or async? Who retries? What does the client see on timeout? | 4 / 5 |
+| **4 Â· Data model** | Entities, keys, the access-pattern table (query â†’ key â†’ store) | Which query is hottest? Which needs a transaction? What is the partition key? | 4 / 6 |
+| **5 Â· High-level design** | One diagram: clients, edge, services, stores, queues, with the read and write paths traced | Which path is latency-critical? Which can be asynchronous? | 8 / 10 |
+| **6 Â· Deep dives** | 1â€“3 hard parts in detail (chosen by you, or by the interviewer) | What is the hardest problem here? Usually: hot keys, ordering, consistency, idempotency, fan-out, real-time location | 12 / 15 |
+| **7 Â· Bottlenecks and failures** | What breaks first at 10Ã— load; what happens when each dependency is slow or down | Single points of failure? Retry storms? Region loss? | 4 / 6 |
+| **8 Â· Trade-offs** | 2â€“3 decisions with the rejected alternative and the reason | What did you give up? When would you choose differently? | 2 / 3 |
+| **9 Â· Evolution** | v1 (small team, one region) â†’ v2 â†’ v3; what you would measure before each step | What is the simplest thing that works today? What triggers the next step? | 2 / 3 |
 
 **Rules that make the framework work:**
 
@@ -117,7 +117,7 @@ Each case study follows the framework and ends with what interviewers look for a
 |---|---|---|---|
 | 01 | [URL shortener](case_studies/01_url_shortener.md) | ID generation, read-heavy caching, analytics pipeline | Illustrative; Twitter Snowflake for IDs |
 | 02 | [Rate limiter](case_studies/02_rate_limiter.md) | Accuracy vs latency across a fleet | Stripe and Cloudflare public posts |
-| 03 | [News feed](case_studies/03_news_feed.md) | Fan-out on write vs read, celebrity accounts | Twitter's public talks (2012–13), Meta TAO |
+| 03 | [News feed](case_studies/03_news_feed.md) | Fan-out on write vs read, celebrity accounts | Twitter's public talks (2012â€“13), Meta TAO |
 | 04 | [Chat at WhatsApp scale](case_studies/04_chat_whatsapp_scale.md) | Persistent connections, ordering, receipts, E2EE | WhatsApp and Discord public posts; numbers illustrative |
 | 05 | [Notification system](case_studies/05_notification_system.md) | Fan-out, provider limits, deduplication, preferences | Illustrative; FCM/APNs limits, Uber RAMEN |
 | 06 | [Ride-hailing dispatch and ETA](case_studies/06_ride_hailing_dispatch_eta.md) | Location ingest, geo-indexing, matching, ETA | Uber H3, RAMEN, DeepETA posts |
@@ -136,22 +136,22 @@ Each case study follows the framework and ends with what interviewers look for a
 
 ## 4. A 10-week study plan
 
-About 8–10 hours a week. If you are in Year 4, run it alongside [CAR401](../../05_shared_years_3_to_5/CAR401_career_lab_ii_interviews_system_design_and_ai/README.md). "AI-off" means you do the drill without any assistant; check your work with one afterwards.
+About 8â€“10 hours a week. If you are in Year 4, run it alongside [CAR401](../../05_shared_years_3_to_5/CAR401_career_lab_ii_interviews_system_design_and_ai/README.md). "AI-off" means you do the drill without any assistant; check your work with one afterwards.
 
 | Week | Learn | Practise (AI-off first) | Deliverable |
 |---|---|---|---|
-| 1 | The framework (this page); [estimation.md](estimation.md) examples 1–3; latency table in [building_blocks.md](building_blocks.md) | 10 estimation drills, 3 minutes each; recite the latency table | Estimation sheet with every assumption written |
-| 2 | Building blocks 1–8 (load balancing to queues) | [01 URL shortener](case_studies/01_url_shortener.md), [02 rate limiter](case_studies/02_rate_limiter.md); LLD [LRU cache](lld/02_lru_cache.md), [rate limiter class](lld/03_rate_limiter_class.md) | Two 45-minute designs on paper, then compare with the case study |
-| 3 | Building blocks 9–15; [estimation.md](estimation.md) examples 4–6 | [03 news feed](case_studies/03_news_feed.md), [05 notifications](case_studies/05_notification_system.md); LLD [parking lot](lld/01_parking_lot.md), [logger/pub-sub](lld/07_logger_pubsub.md) | One recorded solo mock; score it with the [review checklist](review_checklist.md) |
+| 1 | The framework (this page); [estimation.md](estimation.md) examples 1â€“3; latency table in [building_blocks.md](building_blocks.md) | 10 estimation drills, 3 minutes each; recite the latency table | Estimation sheet with every assumption written |
+| 2 | Building blocks 1â€“8 (load balancing to queues) | [01 URL shortener](case_studies/01_url_shortener.md), [02 rate limiter](case_studies/02_rate_limiter.md); LLD [LRU cache](lld/02_lru_cache.md), [rate limiter class](lld/03_rate_limiter_class.md) | Two 45-minute designs on paper, then compare with the case study |
+| 3 | Building blocks 9â€“15; [estimation.md](estimation.md) examples 4â€“6 | [03 news feed](case_studies/03_news_feed.md), [05 notifications](case_studies/05_notification_system.md); LLD [parking lot](lld/01_parking_lot.md), [logger/pub-sub](lld/07_logger_pubsub.md) | One recorded solo mock; score it with the [review checklist](review_checklist.md) |
 | 4 | Real-time systems: connections, presence, geo-indexing | [04 chat](case_studies/04_chat_whatsapp_scale.md), [06 ride-hailing](case_studies/06_ride_hailing_dispatch_eta.md); LLD [elevator](lld/05_elevator.md) | Peer mock (you interview, then swap) |
 | 5 | Correctness and money: idempotency, sagas, reconciliation (SWE401 ch. 8) | [08 UPI switch](case_studies/08_upi_style_payment_switch.md), [09 Tatkal booking](case_studies/09_tatkal_flash_booking.md); LLD [BookMyShow seat locking](lld/06_bookmyshow_seat_locking.md), [Splitwise](lld/04_splitwise.md) | Write a 2-page design doc for one of them |
 | 6 | Scale at the edge: CDNs, video, overload (BE402 ch. 6, 10) | [10 live streaming](case_studies/10_live_video_streaming.md), [07 food delivery](case_studies/07_food_delivery_eta_tracking.md) | LLM mock using the [mock kit](../04_ai_driven_interviews/how_to_run_a_mock_with_any_llm.md) |
 | 7 | Storage internals for interviews: quorums, compaction, repair | [12 key-value store](case_studies/12_distributed_kv_store.md), [11 autocomplete](case_studies/11_search_autocomplete.md); LLD [in-memory file system](lld/08_in_memory_file_system.md) | Explain consistent hashing and quorum reads to a peer in 5 minutes, no notes |
-| 8 | ML and AI design: retrieval, ranking, vector search, LLM serving (blocks 16–17) | [13 recommendations](case_studies/13_recommendation_system.md), [14 RAG assistant](case_studies/14_rag_enterprise_assistant.md) | One ML design mock using the MLE302 structure |
+| 8 | ML and AI design: retrieval, ranking, vector search, LLM serving (blocks 16â€“17) | [13 recommendations](case_studies/13_recommendation_system.md), [14 RAG assistant](case_studies/14_rag_enterprise_assistant.md) | One ML design mock using the MLE302 structure |
 | 9 | AI infrastructure | [15 agent platform](case_studies/15_ai_agent_platform.md), [16 LLM serving](case_studies/16_llm_inference_serving.md) | Critique an AI-generated design for one of them; list every error |
 | 10 | Mixed timed practice | 4 unseen prompts (from SWE401's interview list or your target company's reported prompts), 45 minutes each; 2 LLD problems in 40 minutes each | Final self-score; list your 3 weakest framework steps and redo those drills |
 
-**Mastery gate for this section.** You are ready when, with AI off, you can take a prompt you have not seen and in 45 minutes produce: written requirements with non-goals; estimates within an order of magnitude of a reference; an API and access-pattern table; a diagram whose every box you can justify; one deep dive with numbers; three failure modes with mitigations; and a v1 → v3 evolution, scoring at least 80% on the [review checklist](review_checklist.md).
+**Mastery gate for this section.** You are ready when, with AI off, you can take a prompt you have not seen and in 45 minutes produce: written requirements with non-goals; estimates within an order of magnitude of a reference; an API and access-pattern table; a diagram whose every box you can justify; one deep dive with numbers; three failure modes with mitigations; and a v1 â†’ v3 evolution, scoring at least 80% on the [review checklist](review_checklist.md).
 
 ---
 
@@ -167,23 +167,23 @@ About 8–10 hours a week. If you are in Year 4, run it alongside [CAR401](../..
 
 ## Resources (free first)
 
-- *The System Design Primer* — https://github.com/donnemartin/system-design-primer
-- AWS Builders' Library (articles by AWS engineers on timeouts, retries, load shedding, cells) — https://aws.amazon.com/builders-library/
-- Google SRE book (free online), especially "Handling Overload" and "Addressing Cascading Failures" — https://sre.google/sre-book/table-of-contents/
-- MIT 6.5840 Distributed Systems — https://pdos.csail.mit.edu/6.824/
-- Malte Ubl, "Design Docs at Google" — https://www.industrialempathy.com/posts/design-docs-at-google/
-- Chip Huyen, *Machine Learning Interviews* (free online) — https://huyenchip.com/ml-interviews-book/
-- Paid, optional: Kleppmann, *Designing Data-Intensive Applications*; Xu, *System Design Interview* vols. 1–2 (useful for prompt lists; check its numbers against primary sources).
+- *The System Design Primer* â€” https://github.com/donnemartin/system-design-primer
+- AWS Builders' Library (articles by AWS engineers on timeouts, retries, load shedding, cells) â€” https://aws.amazon.com/builders-library/
+- Google SRE book (free online), especially "Handling Overload" and "Addressing Cascading Failures" â€” https://sre.google/sre-book/table-of-contents/
+- MIT 6.5840 Distributed Systems â€” https://pdos.csail.mit.edu/6.824/
+- Malte Ubl, "Design Docs at Google" â€” https://www.industrialempathy.com/posts/design-docs-at-google/
+- Chip Huyen, *Machine Learning Interviews* (free online) â€” https://huyenchip.com/ml-interviews-book/
+- Paid, optional: Kleppmann, *Designing Data-Intensive Applications*; Xu, *System Design Interview* vols. 1â€“2 (useful for prompt lists; check its numbers against primary sources).
 
 ## Sources
 
 All checked 12 Oct 2026.
 
-- Canva Engineering, "Yes, You Can Use AI in Our Interviews" (11 Jun 2025) — https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/
-- 404 Media, "Meta Is Going to Let Job Candidates Use AI During Coding Tests" (29 Jul 2025) — https://www.404media.co/meta-is-going-to-let-job-candidates-use-ai-during-coding-tests/
-- Anthropic, candidate AI guidance — https://www.anthropic.com/candidate-ai-guidance
-- CNBC, "Meet the 21-year-old helping coders use AI to cheat in Google and other tech job interviews" (9 Mar 2025) — https://www.cnbc.com/2025/03/09/google-ai-interview-coder-cheat.html
-- Chip Huyen, *Machine Learning Interviews* — https://huyenchip.com/ml-interviews-book/
+- Canva Engineering, "Yes, You Can Use AI in Our Interviews" (11 Jun 2025) â€” https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/
+- 404 Media, "Meta Is Going to Let Job Candidates Use AI During Coding Tests" (29 Jul 2025) â€” https://www.404media.co/meta-is-going-to-let-job-candidates-use-ai-during-coding-tests/
+- Anthropic, candidate AI guidance â€” https://www.anthropic.com/candidate-ai-guidance
+- CNBC, "Meet the 21-year-old helping coders use AI to cheat in Google and other tech job interviews" (9 Mar 2025) â€” https://www.cnbc.com/2025/03/09/google-ai-interview-coder-cheat.html
+- Chip Huyen, *Machine Learning Interviews* â€” https://huyenchip.com/ml-interviews-book/
 - Case-study and building-block sources are listed on each page.
 
 _Last reviewed: 2026-10_
