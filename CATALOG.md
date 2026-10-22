@@ -190,7 +190,7 @@ Entry requirements: CS213
 | [SEC404](03_majors/cybersecurity_defense/year_4/SEC404_ai_in_security_operations/README.md) | AI in Security Operations | 4 · 8 | 4 | SEC304, SEC302; recommended: CS214 |
 | [SEC501](03_majors/cybersecurity_defense/year_5/SEC501_frontier_seminar_threat_intelligence/README.md) | Frontier Seminar: Threat Intelligence and Security Research | 5 · 9 | 4 | SEC401, SEC403, SEC402 |
 
-### Ethical Hacking and Offensive Security (Authorized Testing) (OFF)
+### [Ethical Hacking and Offensive Security (Authorized Testing)](03_majors/ethical_hacking_offensive_security/README.md) (OFF)
 
 Entry requirements: CS213
 
@@ -477,7 +477,7 @@ Built on: EMB401, EMB402, MLE404
 | [OV09A](04_overlaps/OV09_edge_ai_secure_iot/OV09A_deploying_models_on_edge_devices/README.md) | Deploying Models on Edge Devices | 4 · 7 | 4 | EMB301, MLE305 (with EMB401 alongside); recommended: MLE404 |
 | [OV09B](04_overlaps/OV09_edge_ai_secure_iot/OV09B_iot_fleet_security_and_over_the_air_updates/README.md) | IoT Fleet Security and Over-the-Air Updates | 4 · 8 | 4 | EMB301, MLE305 (with EMB401, MLE404 alongside) |
 
-### FinTech Systems Engineering (OV10)
+### [FinTech Systems Engineering](04_overlaps/OV10_fintech_systems_engineering/README.md) (OV10)
 
 Built on: BE401, SEC305, DEN303
 
@@ -486,7 +486,7 @@ Built on: BE401, SEC305, DEN303
 | [OV10A](04_overlaps/OV10_fintech_systems_engineering/OV10A_payment_systems_engineering_upi_cards/README.md) | Payment Systems Engineering: UPI, Cards and Ledgers | 4 · 7 | 4 | BE304, SEC305, DEN303 (with BE401 alongside) |
 | [OV10B](04_overlaps/OV10_fintech_systems_engineering/OV10B_fraud_detection_and_risk_systems/README.md) | Fraud Detection and Risk Systems | 4 · 8 | 4 | BE304, SEC305, DEN303 (with BE401 alongside) |
 
-### AI for Science and Research Engineering (OV11)
+### [AI for Science and Research Engineering](04_overlaps/OV11_ai_for_science_research_engineering/README.md) (OV11)
 
 Built on: DLR304, DSC301, MLE501
 
@@ -495,7 +495,7 @@ Built on: DLR304, DSC301, MLE501
 | [OV11A](04_overlaps/OV11_ai_for_science_research_engineering/OV11A_scientific_machine_learning_and_ai_for_discovery/README.md) | Scientific Machine Learning and AI for Discovery | 4 · 7 | 4 | DLR304, DSC301 |
 | [OV11B](04_overlaps/OV11_ai_for_science_research_engineering/OV11B_research_software_engineering/README.md) | Research Software Engineering | 4 · 8 | 4 | DLR304, DSC301 |
 
-### Agent Infrastructure and Platform Engineering (OV12)
+### [Agent Infrastructure and Platform Engineering](04_overlaps/OV12_agent_infrastructure_platform/README.md) (OV12)
 
 Built on: AIE401, OPS403, BE501
 
