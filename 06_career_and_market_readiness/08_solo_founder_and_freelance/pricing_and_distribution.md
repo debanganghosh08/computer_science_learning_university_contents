@@ -19,7 +19,7 @@ Most technical founders underprice and over-build, then wait for users to arrive
 | Model | Works for | Watch out for |
 |---|---|---|
 | One-time purchase | Templates, desktop tools, courses, UI kits | Revenue stops unless you keep selling; updates are unpaid |
-| Lifetime deal | A cash boost early | You carry the cost of serving forever. The case of Tailwind Labs, which sold lifetime licences, shows the risk when new sales fall ([case studies](case_studies.md)) |
+| Lifetime deal | A cash boost early | You carry the cost of serving forever: every customer is paid for once, but support and updates never end, so revenue depends entirely on new sales ([case studies](case_studies.md)) |
 | Subscription (monthly, annual) | Software used continuously | Churn; annual plans with a discount (commonly around two months free) improve cash flow |
 | Per seat | Team tools | Customers share logins; growth depends on team size |
 | Usage-based | APIs, infrastructure, AI features with variable cost | Unpredictable bills worry customers; add caps and alerts |
