@@ -42,13 +42,13 @@
 |---|---|---|---|---|
 | [PRO301](05_shared_years_3_to_5/PRO301_professional_practice_ethics_law_and_responsible/README.md) | Professional Practice: Ethics, Law and Responsible AI | 3 · 5 | 4 | CS213 |
 | [CAR301](05_shared_years_3_to_5/CAR301_career_lab_i_dsa_mastery_portfolio_and_open/README.md) | Career Lab I: DSA Mastery, Portfolio and Open Source | 3 · 6 | 4 | CS201, FND112, FND106 |
-| IND401 | Industry Co-op Studio | 4 · 7 | 4 | CS205 |
-| CAR401 | Career Lab II: Interviews, System Design and AI-Driven Assessments | 4 · 8 | 4 | CAR301 |
-| RES501 | Research Methods and Scientific Writing | 5 · 9 | 4 | none |
-| RES502 | Reading, Reproducing and Extending Papers | 5 · 9 | 4 | none (with RES501 alongside) |
-| THS501 | Thesis or Capstone I | 5 · 9 | 4 | none (with RES501 alongside) |
-| THS502 | Thesis or Capstone II | 5 · 10 | 4 | THS501 |
-| LCH502 | Career Launch and Founder Studio | 5 · 10 | 4 | CAR401 |
+| [IND401](05_shared_years_3_to_5/IND401_industry_co_op_studio/README.md) | Industry Co-op Studio | 4 · 7 | 4 | CS205 |
+| [CAR401](05_shared_years_3_to_5/CAR401_career_lab_ii_interviews_system_design_and_ai/README.md) | Career Lab II: Interviews, System Design and AI-Driven Assessments | 4 · 8 | 4 | CAR301 |
+| [RES501](05_shared_years_3_to_5/RES501_research_methods_and_scientific_writing/README.md) | Research Methods and Scientific Writing | 5 · 9 | 4 | none |
+| [RES502](05_shared_years_3_to_5/RES502_reading_reproducing_and_extending_papers/README.md) | Reading, Reproducing and Extending Papers | 5 · 9 | 4 | none (with RES501 alongside) |
+| [THS501](05_shared_years_3_to_5/THS501_thesis_or_capstone_i/README.md) | Thesis or Capstone I | 5 · 9 | 4 | none (with RES501 alongside) |
+| [THS502](05_shared_years_3_to_5/THS502_thesis_or_capstone_ii/README.md) | Thesis or Capstone II | 5 · 10 | 4 | THS501 |
+| [LCH502](05_shared_years_3_to_5/LCH502_career_launch_and_founder_studio/README.md) | Career Launch and Founder Studio | 5 · 10 | 4 | CAR401 |
 
 ## Majors
 
@@ -68,8 +68,8 @@ Entry requirements: CS201, CS212, CS216
 | [CSG401](03_majors/computer_science_general/year_4/CSG401_formal_methods_and_program_verification/README.md) | Formal Methods and Program Verification | 4 · 7 | 4 | CSG301 |
 | [CSG402](03_majors/computer_science_general/year_4/CSG402_complexity_theory_and_theoretical_cryptography/README.md) | Complexity Theory and Theoretical Cryptography | 4 · 7 | 4 | CSG302 |
 | [CSG403](03_majors/computer_science_general/year_4/CSG403_quantum_computing_for_computer_scientists/README.md) | Quantum Computing for Computer Scientists | 4 · 8 | 4 | CSG303 |
-| CSG404 | Programming Language Theory and Type Systems | 4 · 8 | 4 | CSG304 |
-| CSG501 | Frontier Seminar: AI for Mathematics, Science and Theory | 5 · 9 | 4 | CSG401, CSG403 |
+| [CSG404](03_majors/computer_science_general/year_4/CSG404_programming_language_theory_and_type_systems/README.md) | Programming Language Theory and Type Systems | 4 · 8 | 4 | CSG304 |
+| [CSG501](03_majors/computer_science_general/year_5/CSG501_frontier_seminar_ai_for_mathematics_science/README.md) | Frontier Seminar: AI for Mathematics, Science and Theory | 5 · 9 | 4 | CSG401, CSG403 |
 
 ### [Software Engineering](03_majors/software_engineering/README.md) (SWE)
 
@@ -196,16 +196,16 @@ Entry requirements: CS213
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OFF301 | Ethics, Law, Rules of Engagement and Methodology | 3 · 5 | 4 | CS213 |
-| OFF302 | Web Application Security Testing | 3 · 5 | 4 | CS213 |
-| OFF303 | Network and Infrastructure Security Testing | 3 · 5 | 4 | CS213 |
-| OFF304 | Cloud and Container Security Testing | 3 · 6 | 4 | CS213 |
-| OFF305 | Reporting, Remediation and Bug Bounty Practice | 3 · 6 | 4 | CS213 |
-| OFF401 | Red Teaming, Adversary Emulation and Purple Teaming | 4 · 7 | 4 | OFF301 |
-| OFF402 | Mobile and API Security Testing | 4 · 7 | 4 | OFF302 |
-| OFF403 | AI and LLM Red Teaming | 4 · 8 | 4 | OFF303 |
-| OFF404 | Vulnerability Research, Secure Code Review and Responsible Disclosure | 4 · 8 | 4 | OFF304 |
-| OFF501 | Frontier Seminar: AI-Driven Vulnerability Discovery and Defense | 5 · 9 | 4 | OFF401, OFF403 |
+| [OFF301](03_majors/ethical_hacking_offensive_security/year_3/OFF301_ethics_law_rules_of_engagement_and_methodology/README.md) | Ethics, Law, Rules of Engagement and Methodology | 3 · 5 | 4 | CS213 |
+| [OFF302](03_majors/ethical_hacking_offensive_security/year_3/OFF302_web_application_security_testing/README.md) | Web Application Security Testing | 3 · 5 | 4 | CS213 |
+| [OFF303](03_majors/ethical_hacking_offensive_security/year_3/OFF303_network_and_infrastructure_security_testing/README.md) | Network and Infrastructure Security Testing | 3 · 5 | 4 | CS213 |
+| [OFF304](03_majors/ethical_hacking_offensive_security/year_3/OFF304_cloud_and_container_security_testing/README.md) | Cloud and Container Security Testing | 3 · 6 | 4 | CS213 |
+| [OFF305](03_majors/ethical_hacking_offensive_security/year_3/OFF305_reporting_remediation_and_bug_bounty_practice/README.md) | Reporting, Remediation and Bug Bounty Practice | 3 · 6 | 4 | CS213 |
+| [OFF401](03_majors/ethical_hacking_offensive_security/year_4/OFF401_red_teaming_adversary_emulation_and_purple/README.md) | Red Teaming, Adversary Emulation and Purple Teaming | 4 · 7 | 4 | OFF301 |
+| [OFF402](03_majors/ethical_hacking_offensive_security/year_4/OFF402_mobile_and_api_security_testing/README.md) | Mobile and API Security Testing | 4 · 7 | 4 | OFF302 |
+| [OFF403](03_majors/ethical_hacking_offensive_security/year_4/OFF403_ai_and_llm_red_teaming/README.md) | AI and LLM Red Teaming | 4 · 8 | 4 | OFF303 |
+| [OFF404](03_majors/ethical_hacking_offensive_security/year_4/OFF404_vulnerability_research_secure_code_review/README.md) | Vulnerability Research, Secure Code Review and Responsible Disclosure | 4 · 8 | 4 | OFF304 |
+| [OFF501](03_majors/ethical_hacking_offensive_security/year_5/OFF501_frontier_seminar_ai_driven_vulnerability/README.md) | Frontier Seminar: AI-Driven Vulnerability Discovery and Defense | 5 · 9 | 4 | OFF401, OFF403 |
 
 ### [Security Architecture](03_majors/security_architecture/README.md) (SAR)
 
@@ -370,12 +370,12 @@ Entry requirements: CS205
 | [QAE302](03_majors/software_quality_test_engineering/year_3/QAE302_test_automation_engineering_ui_and_api/README.md) | Test Automation Engineering: UI and API | 3 · 5 | 4 | CS205 |
 | [QAE303](03_majors/software_quality_test_engineering/year_3/QAE303_performance_and_load_testing/README.md) | Performance and Load Testing | 3 · 5 | 4 | CS205 |
 | [QAE304](03_majors/software_quality_test_engineering/year_3/QAE304_testing_in_ci_cd_and_test_infrastructure/README.md) | Testing in CI/CD and Test Infrastructure | 3 · 6 | 4 | CS205 |
-| QAE305 | Mobile and Cross-Browser Testing | 3 · 6 | 4 | CS205 |
-| QAE401 | AI in Testing: Generated Tests, Self-Healing and Test Agents | 4 · 7 | 4 | QAE301 |
-| QAE402 | Testing AI Systems: Evals and Non-Determinism | 4 · 7 | 4 | QAE302 |
-| QAE403 | Security and Accessibility Testing | 4 · 8 | 4 | QAE303 |
-| QAE404 | Quality Engineering Leadership and Metrics | 4 · 8 | 4 | QAE304 |
-| QAE501 | Frontier Seminar: Property-Based Testing, Fuzzing and Verification at Scale | 5 · 9 | 4 | QAE401, QAE403 |
+| [QAE305](03_majors/software_quality_test_engineering/year_3/QAE305_mobile_and_cross_browser_testing/README.md) | Mobile and Cross-Browser Testing | 3 · 6 | 4 | CS205 |
+| [QAE401](03_majors/software_quality_test_engineering/year_4/QAE401_ai_in_testing_generated_tests_self_healing/README.md) | AI in Testing: Generated Tests, Self-Healing and Test Agents | 4 · 7 | 4 | QAE301 |
+| [QAE402](03_majors/software_quality_test_engineering/year_4/QAE402_testing_ai_systems_evals_and_non_determinism/README.md) | Testing AI Systems: Evals and Non-Determinism | 4 · 7 | 4 | QAE302 |
+| [QAE403](03_majors/software_quality_test_engineering/year_4/QAE403_security_and_accessibility_testing/README.md) | Security and Accessibility Testing | 4 · 8 | 4 | QAE303 |
+| [QAE404](03_majors/software_quality_test_engineering/year_4/QAE404_quality_engineering_leadership_and_metrics/README.md) | Quality Engineering Leadership and Metrics | 4 · 8 | 4 | QAE304 |
+| [QAE501](03_majors/software_quality_test_engineering/year_5/QAE501_frontier_seminar_property_based_testing_fuzzing/README.md) | Frontier Seminar: Property-Based Testing, Fuzzing and Verification at Scale | 5 · 9 | 4 | QAE401, QAE403 |
 
 ### [IT Infrastructure and Network Engineering](03_majors/it_infrastructure_networking/README.md) (NET)
 
@@ -429,26 +429,26 @@ Built on: MLE401, OPS401, CLD404
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OV04A | ML Platform Engineering | 4 · 7 | 4 | MLE303, OPS303, CLD303 (with MLE401, OPS401 alongside); recommended: CLD404 |
-| OV04B | LLMOps at Scale | 4 · 8 | 4 | MLE303, OPS303, CLD303 (with MLE401, OPS401, CLD404 alongside) |
+| [OV04A](04_overlaps/OV04_mlops_ml_platform/OV04A_ml_platform_engineering/README.md) | ML Platform Engineering | 4 · 7 | 4 | MLE303, OPS303, CLD303 (with MLE401, OPS401 alongside); recommended: CLD404 |
+| [OV04B](04_overlaps/OV04_mlops_ml_platform/OV04B_llmops_at_scale/README.md) | LLMOps at Scale | 4 · 8 | 4 | MLE303, OPS303, CLD303 (with MLE401, OPS401, CLD404 alongside) |
 
-### AI Security and Safety Engineering (OV05)
+### [AI Security and Safety Engineering](04_overlaps/OV05_ai_security_safety/README.md) (OV05)
 
 Built on: AIE305, OFF403, SAR403
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OV05A | Securing LLM Applications and Agents | 4 · 7 | 4 | AIE305, SAR302; recommended: SAR403 |
-| OV05B | AI Safety, Alignment and Governance for Engineers | 4 · 8 | 4 | AIE305, SAR302 (with SAR403 alongside) |
+| [OV05A](04_overlaps/OV05_ai_security_safety/OV05A_securing_llm_applications_and_agents/README.md) | Securing LLM Applications and Agents | 4 · 7 | 4 | AIE305, SAR302; recommended: SAR403 |
+| [OV05B](04_overlaps/OV05_ai_security_safety/OV05B_ai_safety_alignment_and_governance_for_engineers/README.md) | AI Safety, Alignment and Governance for Engineers | 4 · 8 | 4 | AIE305, SAR302 (with SAR403 alongside) |
 
-### Data Platform and Analytics Engineering (OV06)
+### [Data Platform and Analytics Engineering](04_overlaps/OV06_data_platform_analytics_engineering/README.md) (OV06)
 
 Built on: DEN305, DAN304, CLD305
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OV06A | Building a Modern Data Platform | 4 · 7 | 4 | DEN305, DAN304, CLD305 |
-| OV06B | Semantic Layers and Self-Serve Analytics with AI | 4 · 8 | 4 | DEN305, DAN304, CLD305 |
+| [OV06A](04_overlaps/OV06_data_platform_analytics_engineering/OV06A_building_a_modern_data_platform/README.md) | Building a Modern Data Platform | 4 · 7 | 4 | DEN305, DAN304, CLD305 |
+| [OV06B](04_overlaps/OV06_data_platform_analytics_engineering/OV06B_semantic_layers_and_self_serve_analytics_with_ai/README.md) | Semantic Layers and Self-Serve Analytics with AI | 4 · 8 | 4 | DEN305, DAN304, CLD305 |
 
 ### [Privacy Engineering](04_overlaps/OV07_privacy_engineering/README.md) (OV07)
 
@@ -474,8 +474,8 @@ Built on: EMB401, EMB402, MLE404
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OV09A | Deploying Models on Edge Devices | 4 · 7 | 4 | EMB301, MLE305 (with EMB401 alongside); recommended: MLE404 |
-| OV09B | IoT Fleet Security and Over-the-Air Updates | 4 · 8 | 4 | EMB301, MLE305 (with EMB401, MLE404 alongside) |
+| [OV09A](04_overlaps/OV09_edge_ai_secure_iot/OV09A_deploying_models_on_edge_devices/README.md) | Deploying Models on Edge Devices | 4 · 7 | 4 | EMB301, MLE305 (with EMB401 alongside); recommended: MLE404 |
+| [OV09B](04_overlaps/OV09_edge_ai_secure_iot/OV09B_iot_fleet_security_and_over_the_air_updates/README.md) | IoT Fleet Security and Over-the-Air Updates | 4 · 8 | 4 | EMB301, MLE305 (with EMB401, MLE404 alongside) |
 
 ### FinTech Systems Engineering (OV10)
 
@@ -483,8 +483,8 @@ Built on: BE401, SEC305, DEN303
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OV10A | Payment Systems Engineering: UPI, Cards and Ledgers | 4 · 7 | 4 | BE304, SEC305, DEN303 (with BE401 alongside) |
-| OV10B | Fraud Detection and Risk Systems | 4 · 8 | 4 | BE304, SEC305, DEN303 (with BE401 alongside) |
+| [OV10A](04_overlaps/OV10_fintech_systems_engineering/OV10A_payment_systems_engineering_upi_cards/README.md) | Payment Systems Engineering: UPI, Cards and Ledgers | 4 · 7 | 4 | BE304, SEC305, DEN303 (with BE401 alongside) |
+| [OV10B](04_overlaps/OV10_fintech_systems_engineering/OV10B_fraud_detection_and_risk_systems/README.md) | Fraud Detection and Risk Systems | 4 · 8 | 4 | BE304, SEC305, DEN303 (with BE401 alongside) |
 
 ### AI for Science and Research Engineering (OV11)
 
@@ -492,8 +492,8 @@ Built on: DLR304, DSC301, MLE501
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OV11A | Scientific Machine Learning and AI for Discovery | 4 · 7 | 4 | DLR304, DSC301 |
-| OV11B | Research Software Engineering | 4 · 8 | 4 | DLR304, DSC301 |
+| [OV11A](04_overlaps/OV11_ai_for_science_research_engineering/OV11A_scientific_machine_learning_and_ai_for_discovery/README.md) | Scientific Machine Learning and AI for Discovery | 4 · 7 | 4 | DLR304, DSC301 |
+| [OV11B](04_overlaps/OV11_ai_for_science_research_engineering/OV11B_research_software_engineering/README.md) | Research Software Engineering | 4 · 8 | 4 | DLR304, DSC301 |
 
 ### Agent Infrastructure and Platform Engineering (OV12)
 
@@ -501,5 +501,5 @@ Built on: AIE401, OPS403, BE501
 
 | Code | Course | Year · Semester | Credits | Prerequisites |
 |---|---|---|---|---|
-| OV12A | Running Agents in Production: Sandboxes, Durable Execution and Observability | 4 · 7 | 4 | AIE304, OPS303, BE304 (with AIE401 alongside); recommended: OPS403 |
-| OV12B | Agent Evaluation and Reliability Engineering | 4 · 8 | 4 | AIE304, OPS303, BE304 (with AIE401, OPS403 alongside) |
+| [OV12A](04_overlaps/OV12_agent_infrastructure_platform/OV12A_running_agents_in_production_sandboxes_durable/README.md) | Running Agents in Production: Sandboxes, Durable Execution and Observability | 4 · 7 | 4 | AIE304, OPS303, BE304 (with AIE401 alongside); recommended: OPS403 |
+| [OV12B](04_overlaps/OV12_agent_infrastructure_platform/OV12B_agent_evaluation_and_reliability_engineering/README.md) | Agent Evaluation and Reliability Engineering | 4 · 8 | 4 | AIE304, OPS303, BE304 (with AIE401, OPS403 alongside) |

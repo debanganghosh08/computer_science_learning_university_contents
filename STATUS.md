@@ -2,8 +2,8 @@
 
 What is written so far. Syllabus = the course README; Projects = labs and projects; Chapters = full lesson notes.
 
-- Syllabi: **218 / 257**
-- Labs and projects: **218 / 257**
+- Syllabi: **257 / 257**
+- Labs and projects: **257 / 257**
 - Courses with full chapter notes: **0 / 257**
 
 | Code | Course | Syllabus | Projects | Chapters |
@@ -34,13 +34,13 @@ What is written so far. Syllabus = the course README; Projects = labs and projec
 | [CS216](02_year_2_core_computer_science/semester_4/CS216_programming_languages_compilers_and_interpreters/README.md) | Programming Languages, Compilers and Interpreters | ✓ | ✓ | · |
 | [PRO301](05_shared_years_3_to_5/PRO301_professional_practice_ethics_law_and_responsible/README.md) | Professional Practice: Ethics, Law and Responsible AI | ✓ | ✓ | · |
 | [CAR301](05_shared_years_3_to_5/CAR301_career_lab_i_dsa_mastery_portfolio_and_open/README.md) | Career Lab I: DSA Mastery, Portfolio and Open Source | ✓ | ✓ | · |
-| IND401 | Industry Co-op Studio | · | · | · |
-| CAR401 | Career Lab II: Interviews, System Design and AI-Driven Assessments | · | · | · |
-| RES501 | Research Methods and Scientific Writing | · | · | · |
-| RES502 | Reading, Reproducing and Extending Papers | · | · | · |
-| THS501 | Thesis or Capstone I | · | · | · |
-| THS502 | Thesis or Capstone II | · | · | · |
-| LCH502 | Career Launch and Founder Studio | · | · | · |
+| [IND401](05_shared_years_3_to_5/IND401_industry_co_op_studio/README.md) | Industry Co-op Studio | ✓ | ✓ | · |
+| [CAR401](05_shared_years_3_to_5/CAR401_career_lab_ii_interviews_system_design_and_ai/README.md) | Career Lab II: Interviews, System Design and AI-Driven Assessments | ✓ | ✓ | · |
+| [RES501](05_shared_years_3_to_5/RES501_research_methods_and_scientific_writing/README.md) | Research Methods and Scientific Writing | ✓ | ✓ | · |
+| [RES502](05_shared_years_3_to_5/RES502_reading_reproducing_and_extending_papers/README.md) | Reading, Reproducing and Extending Papers | ✓ | ✓ | · |
+| [THS501](05_shared_years_3_to_5/THS501_thesis_or_capstone_i/README.md) | Thesis or Capstone I | ✓ | ✓ | · |
+| [THS502](05_shared_years_3_to_5/THS502_thesis_or_capstone_ii/README.md) | Thesis or Capstone II | ✓ | ✓ | · |
+| [LCH502](05_shared_years_3_to_5/LCH502_career_launch_and_founder_studio/README.md) | Career Launch and Founder Studio | ✓ | ✓ | · |
 | [CSG301](03_majors/computer_science_general/year_3/CSG301_advanced_algorithms/README.md) | Advanced Algorithms | ✓ | ✓ | · |
 | [CSG302](03_majors/computer_science_general/year_3/CSG302_compiler_construction/README.md) | Compiler Construction | ✓ | ✓ | · |
 | [CSG303](03_majors/computer_science_general/year_3/CSG303_distributed_systems_ii_consensus_replication/README.md) | Distributed Systems II: Consensus, Replication and Scale | ✓ | ✓ | · |
@@ -49,8 +49,8 @@ What is written so far. Syllabus = the course README; Projects = labs and projec
 | [CSG401](03_majors/computer_science_general/year_4/CSG401_formal_methods_and_program_verification/README.md) | Formal Methods and Program Verification | ✓ | ✓ | · |
 | [CSG402](03_majors/computer_science_general/year_4/CSG402_complexity_theory_and_theoretical_cryptography/README.md) | Complexity Theory and Theoretical Cryptography | ✓ | ✓ | · |
 | [CSG403](03_majors/computer_science_general/year_4/CSG403_quantum_computing_for_computer_scientists/README.md) | Quantum Computing for Computer Scientists | ✓ | ✓ | · |
-| CSG404 | Programming Language Theory and Type Systems | · | · | · |
-| CSG501 | Frontier Seminar: AI for Mathematics, Science and Theory | · | · | · |
+| [CSG404](03_majors/computer_science_general/year_4/CSG404_programming_language_theory_and_type_systems/README.md) | Programming Language Theory and Type Systems | ✓ | ✓ | · |
+| [CSG501](03_majors/computer_science_general/year_5/CSG501_frontier_seminar_ai_for_mathematics_science/README.md) | Frontier Seminar: AI for Mathematics, Science and Theory | ✓ | ✓ | · |
 | [SWE301](03_majors/software_engineering/year_3/SWE301_software_architecture_and_design_patterns/README.md) | Software Architecture and Design Patterns | ✓ | ✓ | · |
 | [SWE302](03_majors/software_engineering/year_3/SWE302_low_level_design_and_clean_code_at_scale/README.md) | Low-Level Design and Clean Code at Scale | ✓ | ✓ | · |
 | [SWE303](03_majors/software_engineering/year_3/SWE303_programming_languages_in_practice_go_rust/README.md) | Programming Languages in Practice: Go, Rust and the JVM | ✓ | ✓ | · |
@@ -121,16 +121,16 @@ What is written so far. Syllabus = the course README; Projects = labs and projec
 | [SEC403](03_majors/cybersecurity_defense/year_4/SEC403_malware_analysis_for_defenders/README.md) | Malware Analysis for Defenders | ✓ | ✓ | · |
 | [SEC404](03_majors/cybersecurity_defense/year_4/SEC404_ai_in_security_operations/README.md) | AI in Security Operations | ✓ | ✓ | · |
 | [SEC501](03_majors/cybersecurity_defense/year_5/SEC501_frontier_seminar_threat_intelligence/README.md) | Frontier Seminar: Threat Intelligence and Security Research | ✓ | ✓ | · |
-| OFF301 | Ethics, Law, Rules of Engagement and Methodology | · | · | · |
-| OFF302 | Web Application Security Testing | · | · | · |
-| OFF303 | Network and Infrastructure Security Testing | · | · | · |
-| OFF304 | Cloud and Container Security Testing | · | · | · |
-| OFF305 | Reporting, Remediation and Bug Bounty Practice | · | · | · |
-| OFF401 | Red Teaming, Adversary Emulation and Purple Teaming | · | · | · |
-| OFF402 | Mobile and API Security Testing | · | · | · |
-| OFF403 | AI and LLM Red Teaming | · | · | · |
-| OFF404 | Vulnerability Research, Secure Code Review and Responsible Disclosure | · | · | · |
-| OFF501 | Frontier Seminar: AI-Driven Vulnerability Discovery and Defense | · | · | · |
+| [OFF301](03_majors/ethical_hacking_offensive_security/year_3/OFF301_ethics_law_rules_of_engagement_and_methodology/README.md) | Ethics, Law, Rules of Engagement and Methodology | ✓ | ✓ | · |
+| [OFF302](03_majors/ethical_hacking_offensive_security/year_3/OFF302_web_application_security_testing/README.md) | Web Application Security Testing | ✓ | ✓ | · |
+| [OFF303](03_majors/ethical_hacking_offensive_security/year_3/OFF303_network_and_infrastructure_security_testing/README.md) | Network and Infrastructure Security Testing | ✓ | ✓ | · |
+| [OFF304](03_majors/ethical_hacking_offensive_security/year_3/OFF304_cloud_and_container_security_testing/README.md) | Cloud and Container Security Testing | ✓ | ✓ | · |
+| [OFF305](03_majors/ethical_hacking_offensive_security/year_3/OFF305_reporting_remediation_and_bug_bounty_practice/README.md) | Reporting, Remediation and Bug Bounty Practice | ✓ | ✓ | · |
+| [OFF401](03_majors/ethical_hacking_offensive_security/year_4/OFF401_red_teaming_adversary_emulation_and_purple/README.md) | Red Teaming, Adversary Emulation and Purple Teaming | ✓ | ✓ | · |
+| [OFF402](03_majors/ethical_hacking_offensive_security/year_4/OFF402_mobile_and_api_security_testing/README.md) | Mobile and API Security Testing | ✓ | ✓ | · |
+| [OFF403](03_majors/ethical_hacking_offensive_security/year_4/OFF403_ai_and_llm_red_teaming/README.md) | AI and LLM Red Teaming | ✓ | ✓ | · |
+| [OFF404](03_majors/ethical_hacking_offensive_security/year_4/OFF404_vulnerability_research_secure_code_review/README.md) | Vulnerability Research, Secure Code Review and Responsible Disclosure | ✓ | ✓ | · |
+| [OFF501](03_majors/ethical_hacking_offensive_security/year_5/OFF501_frontier_seminar_ai_driven_vulnerability/README.md) | Frontier Seminar: AI-Driven Vulnerability Discovery and Defense | ✓ | ✓ | · |
 | [SAR301](03_majors/security_architecture/year_3/SAR301_security_architecture_principles_and_frameworks/README.md) | Security Architecture Principles and Frameworks | ✓ | ✓ | · |
 | [SAR302](03_majors/security_architecture/year_3/SAR302_threat_modeling/README.md) | Threat Modeling | ✓ | ✓ | · |
 | [SAR303](03_majors/security_architecture/year_3/SAR303_zero_trust_architecture/README.md) | Zero Trust Architecture | ✓ | ✓ | · |
@@ -225,12 +225,12 @@ What is written so far. Syllabus = the course README; Projects = labs and projec
 | [QAE302](03_majors/software_quality_test_engineering/year_3/QAE302_test_automation_engineering_ui_and_api/README.md) | Test Automation Engineering: UI and API | ✓ | ✓ | · |
 | [QAE303](03_majors/software_quality_test_engineering/year_3/QAE303_performance_and_load_testing/README.md) | Performance and Load Testing | ✓ | ✓ | · |
 | [QAE304](03_majors/software_quality_test_engineering/year_3/QAE304_testing_in_ci_cd_and_test_infrastructure/README.md) | Testing in CI/CD and Test Infrastructure | ✓ | ✓ | · |
-| QAE305 | Mobile and Cross-Browser Testing | · | · | · |
-| QAE401 | AI in Testing: Generated Tests, Self-Healing and Test Agents | · | · | · |
-| QAE402 | Testing AI Systems: Evals and Non-Determinism | · | · | · |
-| QAE403 | Security and Accessibility Testing | · | · | · |
-| QAE404 | Quality Engineering Leadership and Metrics | · | · | · |
-| QAE501 | Frontier Seminar: Property-Based Testing, Fuzzing and Verification at Scale | · | · | · |
+| [QAE305](03_majors/software_quality_test_engineering/year_3/QAE305_mobile_and_cross_browser_testing/README.md) | Mobile and Cross-Browser Testing | ✓ | ✓ | · |
+| [QAE401](03_majors/software_quality_test_engineering/year_4/QAE401_ai_in_testing_generated_tests_self_healing/README.md) | AI in Testing: Generated Tests, Self-Healing and Test Agents | ✓ | ✓ | · |
+| [QAE402](03_majors/software_quality_test_engineering/year_4/QAE402_testing_ai_systems_evals_and_non_determinism/README.md) | Testing AI Systems: Evals and Non-Determinism | ✓ | ✓ | · |
+| [QAE403](03_majors/software_quality_test_engineering/year_4/QAE403_security_and_accessibility_testing/README.md) | Security and Accessibility Testing | ✓ | ✓ | · |
+| [QAE404](03_majors/software_quality_test_engineering/year_4/QAE404_quality_engineering_leadership_and_metrics/README.md) | Quality Engineering Leadership and Metrics | ✓ | ✓ | · |
+| [QAE501](03_majors/software_quality_test_engineering/year_5/QAE501_frontier_seminar_property_based_testing_fuzzing/README.md) | Frontier Seminar: Property-Based Testing, Fuzzing and Verification at Scale | ✓ | ✓ | · |
 | [NET301](03_majors/it_infrastructure_networking/year_3/NET301_routing_and_switching/README.md) | Routing and Switching | ✓ | ✓ | · |
 | [NET302](03_majors/it_infrastructure_networking/year_3/NET302_windows_server_active_directory_and_enterprise/README.md) | Windows Server, Active Directory and Enterprise IT | ✓ | ✓ | · |
 | [NET303](03_majors/it_infrastructure_networking/year_3/NET303_network_automation_and_netdevops/README.md) | Network Automation and NetDevOps | ✓ | ✓ | · |
@@ -247,21 +247,21 @@ What is written so far. Syllabus = the course README; Projects = labs and projec
 | [OV02B](04_overlaps/OV02_cloud_native_backend/OV02B_event_driven_serverless_backends/README.md) | Event-Driven Serverless Backends | ✓ | ✓ | · |
 | [OV03A](04_overlaps/OV03_devsecops/OV03A_software_supply_chain_security/README.md) | Software Supply Chain Security | ✓ | ✓ | · |
 | [OV03B](04_overlaps/OV03_devsecops/OV03B_policy_as_code_and_secure_ci_cd/README.md) | Policy as Code and Secure CI/CD | ✓ | ✓ | · |
-| OV04A | ML Platform Engineering | · | · | · |
-| OV04B | LLMOps at Scale | · | · | · |
-| OV05A | Securing LLM Applications and Agents | · | · | · |
-| OV05B | AI Safety, Alignment and Governance for Engineers | · | · | · |
-| OV06A | Building a Modern Data Platform | · | · | · |
-| OV06B | Semantic Layers and Self-Serve Analytics with AI | · | · | · |
+| [OV04A](04_overlaps/OV04_mlops_ml_platform/OV04A_ml_platform_engineering/README.md) | ML Platform Engineering | ✓ | ✓ | · |
+| [OV04B](04_overlaps/OV04_mlops_ml_platform/OV04B_llmops_at_scale/README.md) | LLMOps at Scale | ✓ | ✓ | · |
+| [OV05A](04_overlaps/OV05_ai_security_safety/OV05A_securing_llm_applications_and_agents/README.md) | Securing LLM Applications and Agents | ✓ | ✓ | · |
+| [OV05B](04_overlaps/OV05_ai_security_safety/OV05B_ai_safety_alignment_and_governance_for_engineers/README.md) | AI Safety, Alignment and Governance for Engineers | ✓ | ✓ | · |
+| [OV06A](04_overlaps/OV06_data_platform_analytics_engineering/OV06A_building_a_modern_data_platform/README.md) | Building a Modern Data Platform | ✓ | ✓ | · |
+| [OV06B](04_overlaps/OV06_data_platform_analytics_engineering/OV06B_semantic_layers_and_self_serve_analytics_with_ai/README.md) | Semantic Layers and Self-Serve Analytics with AI | ✓ | ✓ | · |
 | [OV07A](04_overlaps/OV07_privacy_engineering/OV07A_privacy_by_design_and_privacy_enhancing/README.md) | Privacy by Design and Privacy-Enhancing Technologies | ✓ | ✓ | · |
 | [OV07B](04_overlaps/OV07_privacy_engineering/OV07B_data_protection_law_for_engineers_in_practice/README.md) | Data Protection Law for Engineers in Practice | ✓ | ✓ | · |
 | [OV08A](04_overlaps/OV08_full_stack_ai_product_engineering/OV08A_shipping_ai_features_end_to_end/README.md) | Shipping AI Features End to End | ✓ | ✓ | · |
 | [OV08B](04_overlaps/OV08_full_stack_ai_product_engineering/OV08B_product_analytics_and_growth_for_ai_apps/README.md) | Product Analytics and Growth for AI Apps | ✓ | ✓ | · |
-| OV09A | Deploying Models on Edge Devices | · | · | · |
-| OV09B | IoT Fleet Security and Over-the-Air Updates | · | · | · |
-| OV10A | Payment Systems Engineering: UPI, Cards and Ledgers | · | · | · |
-| OV10B | Fraud Detection and Risk Systems | · | · | · |
-| OV11A | Scientific Machine Learning and AI for Discovery | · | · | · |
-| OV11B | Research Software Engineering | · | · | · |
-| OV12A | Running Agents in Production: Sandboxes, Durable Execution and Observability | · | · | · |
-| OV12B | Agent Evaluation and Reliability Engineering | · | · | · |
+| [OV09A](04_overlaps/OV09_edge_ai_secure_iot/OV09A_deploying_models_on_edge_devices/README.md) | Deploying Models on Edge Devices | ✓ | ✓ | · |
+| [OV09B](04_overlaps/OV09_edge_ai_secure_iot/OV09B_iot_fleet_security_and_over_the_air_updates/README.md) | IoT Fleet Security and Over-the-Air Updates | ✓ | ✓ | · |
+| [OV10A](04_overlaps/OV10_fintech_systems_engineering/OV10A_payment_systems_engineering_upi_cards/README.md) | Payment Systems Engineering: UPI, Cards and Ledgers | ✓ | ✓ | · |
+| [OV10B](04_overlaps/OV10_fintech_systems_engineering/OV10B_fraud_detection_and_risk_systems/README.md) | Fraud Detection and Risk Systems | ✓ | ✓ | · |
+| [OV11A](04_overlaps/OV11_ai_for_science_research_engineering/OV11A_scientific_machine_learning_and_ai_for_discovery/README.md) | Scientific Machine Learning and AI for Discovery | ✓ | ✓ | · |
+| [OV11B](04_overlaps/OV11_ai_for_science_research_engineering/OV11B_research_software_engineering/README.md) | Research Software Engineering | ✓ | ✓ | · |
+| [OV12A](04_overlaps/OV12_agent_infrastructure_platform/OV12A_running_agents_in_production_sandboxes_durable/README.md) | Running Agents in Production: Sandboxes, Durable Execution and Observability | ✓ | ✓ | · |
+| [OV12B](04_overlaps/OV12_agent_infrastructure_platform/OV12B_agent_evaluation_and_reliability_engineering/README.md) | Agent Evaluation and Reliability Engineering | ✓ | ✓ | · |
