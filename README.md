@@ -2,6 +2,17 @@
 
 **A free, open, 5-year university curriculum for every computer science and IT role, built for the age of AI. It takes you from zero to industry-ready, and on to research.**
 
+## Start here (60 seconds)
+
+1. **Read** [`00_start_here/`](00_start_here/README.md): a 15-minute guide to how this works and where you begin.
+2. **Year 1 first, for everyone:** open [`01_year_1_foundations/`](01_year_1_foundations/README.md) and begin with course **FND101, Programming I (Python)**. Already know some of it? Take the [placement check](00_start_here/05_placement_check.md) to skip ahead.
+3. **Then pick a major:** Year 2 is common to all; from Year 3 you follow one of 20 majors in [`03_majors/`](03_majors/). Not sure which? Read [choose your major](00_start_here/02_choose_your_major.md).
+4. **Lost?** [`CATALOG.md`](CATALOG.md) lists every course in order; [`STATUS.md`](STATUS.md) shows what is written.
+
+**What is in it today:** 257 course syllabi, each with weekly plans, labs and three projects. Full lesson notes (`chapters/`) are not written yet.
+
+---
+
 AI now writes a large share of everyday code, answers first-line support tickets, drafts SQL, and triages security alerts. Some jobs are shrinking and others are growing fast, and the skills that make someone hard to replace have changed. Most curricula have not caught up. This one is written for that reality:
 
 - **Every course is AI-native.** Each one says what AI tools already do in that area, what you must still own, which drills to do without AI, and how to verify AI output.
@@ -28,7 +39,7 @@ docs/CONTENT_STANDARD.md            how every page is written (templates and qua
 catalog.json                        the source of truth for every course code, title, semester and prerequisite
 ```
 
-Every course folder has a `README.md` (the syllabus: chapters, lessons, weekly plan, assessment, resources), a `projects.md` (labs and projects), and `chapters/` (lesson notes).
+Every course folder has a `README.md` (the syllabus: chapters, lessons, weekly plan, assessment, resources) and a `projects.md` (labs and projects). Full lesson notes in `chapters/` are being added course by course.
 
 ## The 5-year map
 
