@@ -1,3 +1,7 @@
 
 # tool crash dumps
 *.stackdump
+
+# Python caches
+__pycache__/
+*.pyc
