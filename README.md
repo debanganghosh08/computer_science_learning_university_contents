@@ -34,7 +34,7 @@ AI now writes a large share of everyday code, answers first-line support tickets
 04_overlaps/                        12 cross-field specializations (e.g. cloud security, MLOps, AI security, FinTech)
 05_shared_years_3_to_5/             ethics and law, career labs, industry co-op, research methods, thesis, career launch
 06_career_and_market_readiness/     market map, DSA for hiring, system design, AI-driven interviews, industry projects, portfolio, founder path
-07_library/                         glossary, reading lists, free resource index, certifications map
+07_library/                         video library (3,743 talks matched to courses), free resource index, certifications map
 docs/CONTENT_STANDARD.md            how every page is written (templates and quality bar)
 catalog.json                        the source of truth for every course code, title, semester and prerequisite
 ```
@@ -89,7 +89,7 @@ Each major lives in [`03_majors/`](03_majors/), and its README is the full learn
 
 ## Contributing
 
-Corrections and improvements are welcome. Read [`docs/CONTENT_STANDARD.md`](docs/CONTENT_STANDARD.md) first: specific beats generic, every fact needs a dated source, and security content teaches defense and authorized practice only. After adding course files, run `python tools/build_indexes.py`.
+Corrections and improvements are welcome. Read [`docs/CONTENT_STANDARD.md`](docs/CONTENT_STANDARD.md) first: specific beats generic, every fact needs a dated source, and security content teaches defense and authorized practice only. After adding course files, run `python tools/build_indexes.py` and `python tools/check_links.py`.
 
 ## License
 

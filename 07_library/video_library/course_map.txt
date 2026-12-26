@@ -1,0 +1,259 @@
+# course code | topic ids the video must belong to (any of) | words or phrases that make it a match
+# Edit this file to improve a course's watch list, then run tools/build_video_library.py
+FND101 | scripting-languages university-lectures education-learning software-practice-careers recreational-math | python; learn programming; introduction to programming; computational thinking; cs50; learn to code; beginner programming
+FND102 | computer-architecture history-of-computing electronics-circuits operating-systems hardware-other university-lectures | how computers work; breadboard computer; 8-bit computer; logic gates; how cpus work; how a cpu works; nand; transistor; binary; build a computer; computer from scratch
+FND103 | pure-mathematics recreational-math logic-formal-methods probability-game-theory algorithms-data-structures computational-theory math-theory-other university-lectures | graph theory; combinatorics; discrete math; number theory; logic; proof; set theory; induction; prime numbers
+FND104 | linux-open-source-os operating-systems software-practice-careers testing-debugging-tools software-other history-of-computing scripting-languages | git; unix; shell; bash; command line; terminal; vim; emacs; tmux; linux; plan 9
+FND105 | llms-generative-ai education-learning ai-data-other software-practice-careers productivity-self-improvement | chatgpt; llm; how i use; learning how to learn; ai coding; vibe coding; prompt; learning techniques; study
+FND106 | education-learning science-method-communication software-practice-careers literature-writing productivity-self-improvement management-leadership | how to speak; writing; presentation; public speaking; communication; giving talks; technical writing
+FND111 | programming-language-design scripting-languages software-architecture-design functional-programming systems-programming-languages web-development | object-oriented; oop; java; typescript; smalltalk; inheritance; type system; polymorphism
+FND112 | algorithms-data-structures software-performance university-lectures functional-programming | data structures; algorithm; sorting; hash table; trees; linked list; binary search; heap
+FND113 | pure-mathematics recreational-math math-theory-other university-lectures machine-learning | linear algebra; calculus; matrix; matrices; vectors; eigenvalues; derivative; determinant
+FND114 | web-development scripting-languages ux-ui-design internet-culture networking-internet | javascript; css; html; http; web standards; web page; web design; browser
+FND115 | databases-storage software-architecture-design data-science-statistics | sql; relational; database; postgres; sqlite; data model
+FND116 | probability-game-theory data-science-statistics recreational-math pure-mathematics university-lectures | probability; statistics; bayes; bayesian; central limit; normal distribution; monte carlo; random
+CS201 | algorithms-data-structures computational-theory university-lectures recreational-math | algorithm; complexity; np-complete; p vs np; dynamic programming; graph algorithm; computational complexity; sorting; big o
+CS202 | computer-architecture software-performance systems-programming-languages electronics-circuits | cpu; cache; c programming; assembly; microarchitecture; x86; risc-v; processor; branch prediction; memory hierarchy; simd
+CS203 | operating-systems linux-open-source-os systems-programming-languages software-performance | operating system; kernel; scheduler; virtual memory; file system; filesystem; processes; unix; threads
+CS204 | networking-internet distributed-systems history-of-computing systems-other | tcp; internet protocol; networking; dns; bgp; ethernet; bufferbloat; routing; packet; submarine cable; quic; named data networking
+CS205 | software-architecture-design testing-debugging-tools software-practice-careers | software engineering; testing; refactoring; code review; test-driven; tdd; simple; software design; agile; debugging
+CS206 | pure-mathematics recreational-math machine-learning probability-game-theory university-lectures data-science-statistics math-theory-other | linear algebra; gradient; optimization; probability; matrix; singular value; convex; fourier; calculus
+CS211 | databases-storage distributed-systems software-performance | database; b-tree; storage engine; query optimizer; transactions; isolation; column store; write-ahead; lsm; sqlite; postgres
+CS212 | distributed-systems databases-storage software-architecture-design networking-internet | distributed systems; consensus; raft; paxos; crdt; eventual consistency; cap theorem; clocks; replication; failure
+CS213 | security-hacking cryptography privacy-surveillance | security; cryptography; encryption; authentication; vulnerabilities; password; trust; threat
+CS214 | machine-learning data-science-statistics university-lectures ai-data-other | machine learning; neural network; regression; classification; supervised; gradient descent; decision tree
+CS215 | cloud-devops-sre linux-open-source-os distributed-systems software-architecture-design | devops; cloud; docker; containers; deployment; aws; infrastructure; kubernetes; site reliability; serverless
+CS216 | compilers-interpreters programming-language-design functional-programming systems-programming-languages | compiler; interpreter; parser; parsing; virtual machine; language design; llvm; lisp; garbage collection; jit
+PRO301 | ai-safety-impact privacy-surveillance hacker-culture-free-software free-speech-censorship philosophy-ethics tech-industry-business software-practice-careers | ethics; privacy; copyright; surveillance; responsible; license; free software; regulation; dark patterns; bias
+CAR301 | software-practice-careers algorithms-data-structures hacker-culture-free-software linux-open-source-os startups-entrepreneurship | career; open source; interview; hiring; portfolio; maintainer; job; developer skills
+IND401 | software-practice-careers management-leadership tech-company-stories software-architecture-design | team; engineering culture; working at; productivity; collaboration; legacy; code review; estimates
+CAR401 | software-practice-careers distributed-systems management-leadership software-architecture-design labor-work-wealth | interview; system design; negotiation; salary; hiring; career; scalability
+RES501 | science-method-communication education-learning literature-writing ideas-education-other data-science-statistics | research; scientific; academic writing; writing; replication; peer review; you and your research; how to speak
+RES502 | science-method-communication machine-learning university-lectures computational-theory distributed-systems | paper; reproducib; research; papers we love; replication crisis; p-hacking
+THS501 | science-method-communication productivity-self-improvement education-learning tech-figures-interviews | research; you and your research; creativity; problem solving; great work; hamming
+THS502 | science-method-communication literature-writing education-learning productivity-self-improvement | writing; how to speak; presentation; finish; creativity; craft
+LCH502 | startups-entrepreneurship product-growth-marketing indie-game-development investing-personal-finance management-leadership | startup; founder; bootstrapp; pricing; first customers; sales; y combinator; indie; marketing
+CSG301 | algorithms-data-structures computational-theory university-lectures | algorithm; data structures; approximation; randomized; flow; hashing; geometry; string matching; bloom filter
+CSG302 | compilers-interpreters programming-language-design | compiler; llvm; optimization; register allocation; code generation; undefined behavior; parsing; jit
+CSG303 | distributed-systems databases-storage | consensus; raft; paxos; crdt; replication; consistency; distributed; tla+; jepsen; spanner
+CSG304 | computer-graphics-rendering game-programming-engines animation-vfx creative-coding-generative-art demoscene-retrocomputing | rendering; ray tracing; graphics; shader; gpu; path tracing; opengl; vulkan; signed distance; 3d
+CSG305 | gui-hci-history ux-ui-design vr-ar-spatial product-industrial-design | interface; hci; user experience; usability; interaction; mother of all demos; augment; design principles; bret victor
+CSG401 | logic-formal-methods programming-language-design computational-theory distributed-systems testing-debugging-tools | formal; verification; proof; tla+; theorem prover; lean; coq; type theory; specification; model checking
+CSG402 | computational-theory cryptography information-theory logic-formal-methods | complexity; p vs np; turing; halting; zero knowledge; zero-knowledge; cryptography; computability; godel; elliptic curve
+CSG403 | quantum-computing quantum-physics computational-theory | quantum comput; qubit; shor; entanglement; bell; quantum algorithm
+CSG404 | programming-language-design functional-programming logic-formal-methods | type system; type theory; dependent types; lambda calculus; category theory; haskell; monad; propositions as types; idris
+CSG501 | ai-data-other machine-learning logic-formal-methods pure-mathematics llms-generative-ai | alphafold; lean; mathematic; theorem; ai for science; alphago; discovery; proof assistant
+SWE301 | software-architecture-design functional-programming software-practice-careers | architecture; design patterns; domain-driven; event sourcing; hexagonal; simple made easy; modular; coupling; microservices; boundaries
+SWE302 | software-architecture-design software-practice-careers testing-debugging-tools programming-language-design | clean code; object-oriented; refactoring; naming; api design; readab; abstraction; complexity; deep modules; solid
+SWE303 | systems-programming-languages programming-language-design scripting-languages functional-programming software-performance | rust; golang; go programming; jvm; java; concurrency is not; zig; c++; kotlin
+SWE304 | llms-generative-ai software-practice-careers testing-debugging-tools ai-data-other | ai coding; coding agent; copilot; llm; software 3.0; vibe coding; claude; agents
+SWE305 | software-performance systems-programming-languages functional-programming computer-architecture | concurrency; performance; lock-free; threads; parallel; cache; data-oriented; latency; profiling; simd
+SWE401 | distributed-systems software-architecture-design databases-storage cloud-devops-sre tech-company-stories | scaling; scalab; architecture; scaling; netflix; google; microservices; twitter; availability; whatsapp
+SWE402 | software-architecture-design software-practice-careers software-other history-of-computing | legacy; refactoring; rewrite; cobol; technical debt; maintenance; migration; strangler
+SWE403 | cloud-devops-sre testing-debugging-tools distributed-systems software-practice-careers | reliability; incident; observability; monitoring; outage; postmortem; how complex systems fail; debugging; resilience; failure
+SWE404 | management-leadership software-practice-careers tech-company-stories | leadership; manager; management; strategy; engineering culture; intent; teams; autonomy
+SWE501 | llms-generative-ai software-practice-careers programming-language-design ai-data-other logic-formal-methods | program synthesis; agent; ai; software 2.0; software 3.0; future of programming; synthesis
+BE301 | web-development software-architecture-design networking-internet systems-other | api; rest; graphql; grpc; http; protocol; hypermedia
+BE302 | web-development scripting-languages software-architecture-design software-performance systems-programming-languages | rails; django; node; elixir; phoenix; spring; web framework; backend; asyncio; erlang
+BE303 | databases-storage | postgres; redis; nosql; database; sqlite; data model; mongodb; cassandra; datomic; index
+BE304 | distributed-systems software-architecture-design databases-storage functional-programming | event sourcing; kafka; message; queue; stream; event-driven; log; cqrs; actor; turning the database
+BE305 | security-hacking cryptography web-development privacy-surveillance | authentication; oauth; password; web security; sql injection; tls; authorization; passkey; crypto
+BE401 | tech-industry-business databases-storage distributed-systems software-architecture-design investing-personal-finance cryptography | payment; transaction; bank; ledger; idempoten; credit card; money; tigerbeetle; accounting
+BE402 | software-performance distributed-systems databases-storage cloud-devops-sre | latency; caching; scaling; performance; load; sharding; percentile; throughput; how not to measure
+BE403 | llms-generative-ai databases-storage machine-learning | llm; embedding; vector; gpt; inference; retrieval; semantic search
+BE404 | software-architecture-design distributed-systems cloud-devops-sre | microservices; service mesh; monolith; kubernetes; platform; envoy; services
+BE501 | cloud-devops-sre distributed-systems web-development software-architecture-design | serverless; edge; durable; lambda; webassembly; wasm; workflow; unikernel
+FE301 | scripting-languages web-development programming-language-design | javascript; typescript; event loop; ecmascript; async; closures; the good parts
+FE302 | web-development functional-programming | react; component; redux; elm; svelte; vue; virtual dom; hooks; reactive
+FE303 | web-development ux-ui-design graphic-design-typography | css; accessibility; design system; typography; layout; screen reader; responsive; font
+FE304 | web-development software-performance networking-internet scripting-languages | browser; web performance; v8; chrome; servo; rendering; jank; page load; firefox; webassembly
+FE305 | testing-debugging-tools web-development scripting-languages | testing; javascript; debugging; devtools; tooling; build; hot reload; bundler
+FE401 | web-development functional-programming software-architecture-design | full stack; full-stack; phoenix liveview; server-side; next.js; local-first; clojurescript; htmx; svelte; meteor; single page
+FE402 | computer-graphics-rendering creative-coding-generative-art animation-vfx web-development game-programming-engines | webgl; webgpu; shader; animation; canvas; three.js; svg; creative coding; generative; splines; bezier
+FE403 | llms-generative-ai ux-ui-design gui-hci-history | interface; conversational; ai; chat; agent; voice; assistant; malleable
+FE404 | web-development software-architecture-design software-performance ux-ui-design | architecture; large scale; state management; offline; local-first; micro frontend; performance; scaling; scalab
+FE501 | vr-ar-spatial gui-hci-history computer-vision-speech consumer-devices | augmented reality; virtual reality; ar; vr; multi-touch; gesture; spatial; vision pro; kinect; dynamicland
+MOB301 | consumer-devices programming-language-design web-development operating-systems | android; kotlin; mobile app; java
+MOB302 | consumer-devices programming-language-design web-development history-of-computing | swift; ios; iphone; swiftui; objective-c; app store
+MOB303 | web-development consumer-devices scripting-languages | react native; flutter; dart; cross-platform; mobile
+MOB304 | distributed-systems web-development databases-storage software-architecture-design | local-first; offline; sync; crdt; collaborat
+MOB305 | consumer-devices tech-industry-business networking-internet web-development | mobile payment; maps; notification; nfc; location; gps; bluetooth
+MOB401 | consumer-devices security-hacking software-performance repair-teardown | iphone; android; mobile; jailbreak; battery; release
+MOB402 | machine-learning computer-vision-speech consumer-devices llms-generative-ai | on-device; mobile; phone; small model; speech recognition; edge
+MOB403 | software-architecture-design distributed-systems consumer-devices | mobile; whatsapp; offline; sync; push
+MOB404 | product-growth-marketing psychology-behavior ux-ui-design data-science-statistics | growth; retention; habit; addictive; mobile game; monetiz; a/b; experiment
+MOB501 | vr-ar-spatial consumer-devices embedded-diy-electronics gui-hci-history | wearable; augmented; watch; glasses; ambient; ubiquitous; headset
+CLD301 | cloud-devops-sre distributed-systems tech-company-stories | aws; amazon; azure; google cloud; cloud; re:invent; data center
+CLD302 | cloud-devops-sre software-architecture-design linux-open-source-os | terraform; infrastructure as code; nix; configuration; declarative; ansible; immutable
+CLD303 | cloud-devops-sre linux-open-source-os operating-systems | docker; container; kubernetes; helm; cgroups; namespaces; jails; zones; borg
+CLD304 | networking-internet cloud-devops-sre distributed-systems systems-other | network; dns; load balanc; cdn; bgp; anycast; cloudflare
+CLD305 | databases-storage distributed-systems cloud-devops-sre | s3; storage; dynamodb; aurora; managed; spanner; disk; durability; zfs
+CLD401 | cloud-devops-sre distributed-systems software-architecture-design | serverless; lambda; event-driven; functions; firecracker
+CLD402 | cloud-devops-sre tech-company-stories tech-industry-business networking-internet | multi-cloud; migration; cloud exit; on-premise; hybrid; self-host; cloud
+CLD403 | cloud-devops-sre tech-industry-business software-performance | cloud cost; cost; expensive; efficiency; bill
+CLD404 | machine-learning semiconductors-manufacturing computer-architecture llms-generative-ai | gpu; tpu; inference; nvidia; accelerator; training; ai chip; data center
+CLD501 | cloud-devops-sre cryptography distributed-systems networking-internet operating-systems | enclave; confidential; planet-scale; oxide; data center; hyperscal; hypervisor; virtualization
+OPS301 | cloud-devops-sre testing-debugging-tools software-practice-careers | continuous delivery; continuous integration; continuous deployment; ci/cd; deploy; build system; release; monorepo; bazel
+OPS302 | linux-open-source-os operating-systems cloud-devops-sre | linux; systemd; zfs; bsd; unix; sysadmin; init; ebpf; dtrace
+OPS303 | cloud-devops-sre testing-debugging-tools software-performance operating-systems | observability; monitoring; metrics; distributed tracing; logging; dtrace; alert; profiling; latency
+OPS304 | cloud-devops-sre distributed-systems management-leadership engineering-making-other aviation | site reliability; sre; incident; outage; on-call; failure; postmortem; reliability; complex systems; checklist
+OPS305 | cloud-devops-sre linux-open-source-os | nix; configuration; gitops; ansible; puppet; reproducible; declarative; guix
+OPS401 | cloud-devops-sre software-practice-careers management-leadership | platform; developer experience; kubernetes; internal tools; developer productivity; heroku
+OPS402 | cloud-devops-sre distributed-systems testing-debugging-tools aviation | chaos; resilience; failure; complex systems; simulation; fault; jepsen; normal accidents; drift
+OPS403 | cloud-devops-sre llms-generative-ai ai-data-other software-practice-careers | automation; autonomous; ai; operations; agent; ironies
+OPS404 | software-performance operating-systems cloud-devops-sre databases-storage | performance; latency; capacity; queue; brendan gregg; flame graph; benchmark; coordinated omission; utilization
+OPS501 | cloud-devops-sre distributed-systems robotics ai-data-other | autonomous; self-healing; automation; borg; control theory; feedback
+SEC301 | security-hacking networking-internet privacy-surveillance | network; firewall; dns; bgp; wifi; tls; internet; ddos; vpn; tor
+SEC302 | security-hacking cloud-devops-sre privacy-surveillance | security; defend; breach; monitoring; attack; soc; nsa; disrupting
+SEC303 | security-hacking cryptography privacy-surveillance | identity; password; authentication; two-factor; phishing; passkey; login
+SEC304 | security-hacking operating-systems computer-architecture | kernel; sandbox; secure boot; hardening; memory safety; windows; intel management; tpm; privilege; openbsd; exploit mitigation
+SEC305 | privacy-surveillance security-hacking law-policing-justice tech-industry-business | risk; compliance; policy; law; regulation; gdpr; audit; governance; privacy
+SEC401 | security-hacking | detection; threat; apt; attack; nation-state; hunting; stuxnet; intrusion; supply chain
+SEC402 | security-hacking privacy-surveillance law-policing-justice | forensic; incident; breach; investigation; ransomware; trail; tracking down; cuckoo
+SEC403 | security-hacking computer-architecture compilers-interpreters testing-debugging-tools | malware; reverse engineering; virus; worm; ransomware; stuxnet; ghidra; disassembl
+SEC404 | security-hacking ai-safety-impact llms-generative-ai | ai; adversarial; machine learning; deepfake; llm; voice clon; automated
+SEC501 | security-hacking privacy-surveillance geopolitics-foreign-policy | nation-state; threat intelligence; security research; ccc; def con; black hat; cyber war; snowden; defcon
+OFF301 | security-hacking law-policing-justice hacker-culture-free-software | ethic; law; penetration test; physical security; social engineering; hacker; disclosure; don't talk to the police; pentest
+OFF302 | security-hacking web-development | web security; xss; injection; browser security; web application; csrf; phishing; web
+OFF303 | security-hacking networking-internet | network; wifi; infrastructure; router; modem; protocol; physical; radio; scada
+OFF304 | security-hacking cloud-devops-sre | container; cloud; docker; kubernetes; aws; sandbox; serverless
+OFF305 | security-hacking hacker-culture-free-software | bug bounty; disclosure; report; vulnerability; responsible; writeup; lawsuit
+OFF401 | security-hacking | red team; adversar; physical; social engineering; nation state; elevator; lock; lockpick; attack
+OFF402 | security-hacking consumer-devices | mobile; iphone; android; api; ios; phone; sim; jailbreak
+OFF403 | ai-safety-impact llms-generative-ai security-hacking machine-learning computer-vision-speech | prompt injection; adversarial; jailbreak; red team; misalign; attack; fool
+OFF404 | security-hacking testing-debugging-tools systems-programming-languages compilers-interpreters | fuzz; vulnerability; exploit; memory safety; reverse engineering; side channel; code review; spectre; rowhammer; undefined behavior
+OFF501 | security-hacking ai-safety-impact testing-debugging-tools | fuzz; ai; automated; vulnerability; cyber grand challenge; machine learning; llm
+SAR301 | security-hacking software-architecture-design privacy-surveillance operating-systems | security architecture; secure; threat; capability; principle; qubes; security engineering; trust; sandbox
+SAR302 | security-hacking privacy-surveillance cryptography | threat model; threat; attack; adversar; opsec; risk; trust
+SAR303 | security-hacking networking-internet cloud-devops-sre | zero trust; beyondcorp; vpn; perimeter; identity; authentication; wireguard; nsa
+SAR304 | cryptography | cryptography; elliptic; tls; certificate; public key; diffie; rsa; hash; aes; key exchange; random number; signal protocol
+SAR305 | security-hacking cloud-devops-sre testing-debugging-tools software-practice-careers | supply chain; reproducible; trusting trust; secure; memory safe; dependency; backdoor; signing
+SAR401 | security-hacking cloud-devops-sre cryptography | cloud; aws; hypervisor; encryption; isolation; tenant; enclave; key management
+SAR402 | security-hacking cryptography privacy-surveillance | identity; authentication; password; certificate; single sign; decentralized identity; biometric; aadhaar
+SAR403 | ai-safety-impact llms-generative-ai security-hacking | ai safety; alignment; prompt injection; agent; misuse; adversarial; deception
+SAR404 | security-hacking cloud-devops-sre management-leadership aviation engineering-making-other | resilience; disaster; failure; complex systems; crisis; safety; outage; accident; chernobyl
+SAR501 | cryptography quantum-computing security-hacking | post-quantum; quantum; lattice; shor; quantum computers; cryptography
+DAN301 | databases-storage data-science-statistics product-industrial-design | sql; excel; spreadsheet; you suck at excel; query; analytics; window functions
+DAN302 | data-science-statistics probability-game-theory microeconomics-behavioral science-method-communication | statistics; p-value; experiment; hypothesis; significance; p-hacking; bayesian; sampling; regression
+DAN303 | data-visualization | visualization; chart; data; map; storytelling; statistics; rosling; tufte; d3
+DAN304 | databases-storage data-science-statistics software-architecture-design | data warehouse; analytics; dbt; column; duckdb; data model; semantic
+DAN305 | product-growth-marketing startups-entrepreneurship data-science-statistics | metrics; growth; retention; analytics; product-market; conversion; funnel; pricing; cohort
+DAN401 | llms-generative-ai data-science-statistics ai-data-other | llm; ai; notebook; code interpreter; data analysis; hallucinat; gpt
+DAN402 | data-science-statistics probability-game-theory macroeconomics | forecast; prediction; superforecasting; time series; uncertainty; black swan; silver
+DAN403 | investing-personal-finance data-science-statistics medicine-disease microeconomics-behavioral product-growth-marketing | finance; financial; market; marketing; healthcare; pricing; analysis; accounting
+DAN404 | privacy-surveillance data-science-statistics science-method-communication | data privacy; anonym; bias; data quality; big data; weapons of math; differential privacy
+DAN501 | data-science-statistics probability-game-theory microeconomics-behavioral psychology-behavior | causal; decision; correlation; game theory; judgment; simpson; counterfactual; uncertainty
+DSC301 | data-science-statistics probability-game-theory university-lectures | statistic; bayesian; inference; regression; sampling; likelihood; confidence; markov
+DSC302 | machine-learning data-science-statistics | machine learning; applied; decision tree; random forest; gradient boosting; scikit; kaggle; fast.ai
+DSC303 | scripting-languages data-science-statistics databases-storage software-performance | pandas; numpy; jupyter; data science; dataframe; duckdb; r language; notebooks; python data; julia
+DSC304 | data-science-statistics science-method-communication probability-game-theory microeconomics-behavioral | causal; experiment; randomized; p-hacking; correlation; hypothesis; replication; confound
+DSC305 | machine-learning data-science-statistics | feature; model; overfitting; evaluation; cross-validation; principal component; pca; dimensionality
+DSC401 | data-science-statistics probability-game-theory machine-learning information-theory | time series; forecast; kalman; fourier; signal; prediction; markov
+DSC402 | llms-generative-ai machine-learning language-linguistics computer-vision-speech | natural language; nlp; word embedding; text; language model; translation; speech; tokeniz
+DSC403 | machine-learning data-science-statistics internet-culture product-growth-marketing | recommend; algorithm; personaliz; netflix; youtube algorithm; tiktok; ranking
+DSC404 | machine-learning data-science-statistics scripting-languages data-visualization | production; deploy; notebooks; reproducib; data science; communicat; technical debt
+DSC501 | data-science-statistics machine-learning probability-game-theory ai-data-other | bayesian; probabilistic programming; causal; scientific; stan; julia; gaussian process; monte carlo
+DEN301 | databases-storage data-science-statistics software-architecture-design | data warehouse; data model; schema; column; normal form; dimensional; analytics; datomic
+DEN302 | databases-storage distributed-systems functional-programming | spark; mapreduce; hadoop; big data; batch; dataflow; parallel
+DEN303 | distributed-systems databases-storage software-architecture-design | kafka; stream; flink; log; event; dataflow; materialize; real-time; inside out
+DEN304 | cloud-devops-sre databases-storage data-science-statistics scripting-languages | airflow; pipeline; workflow; data engineering; etl; scheduler; dag
+DEN305 | databases-storage distributed-systems | parquet; column; storage; duckdb; object storage; lakehouse; arrow; iceberg; compression
+DEN401 | data-science-statistics databases-storage testing-debugging-tools | data quality; schema; contract; validation; garbage; observability; spec
+DEN402 | databases-storage cloud-devops-sre | bigquery; snowflake; databricks; dremel; cloud database; redshift; warehouse; spanner
+DEN403 | llms-generative-ai databases-storage machine-learning | embedding; vector; retrieval; rag; search; tokeniz; data set; dataset; crawl
+DEN404 | privacy-surveillance databases-storage data-science-statistics | privacy; anonym; differential privacy; lineage; provenance; gdpr; bitemporal
+DEN501 | databases-storage distributed-systems software-performance | query engine; vectorized; query optimiz; duckdb; differential dataflow; incremental; clickhouse; simd; database
+MLE301 | machine-learning data-science-statistics algorithms-data-structures | machine learning; support vector; decision tree; from scratch; k-means; gradient; neural network; learning theory; boosting
+MLE302 | machine-learning ai-data-other self-driving-cars software-architecture-design | machine learning; production; system; tesla; autopilot; software 2.0; technical debt; engineering
+MLE303 | machine-learning data-science-statistics | training; experiment; pipeline; dataset; feature; reproducib; hyperparameter
+MLE304 | machine-learning ai-safety-impact data-science-statistics computer-vision-speech | bias; fairness; robust; adversarial; evaluation; interpretab; overfitting; benchmark; explain
+MLE305 | machine-learning computer-vision-speech data-science-statistics | applied; image; classification; fast.ai; practical deep learning; text; recognition; kaggle
+MLE401 | machine-learning cloud-devops-sre data-science-statistics | production; deploy; monitoring; mlops; drift; pipeline; serving
+MLE402 | machine-learning llms-generative-ai computer-architecture | distributed training; gpu; scaling; large-scale; parallel; tpu; reproduce gpt; jeff dean; supercomputer
+MLE403 | machine-learning data-science-statistics internet-culture algorithms-data-structures | recommend; ranking; search; pagerank; embedding; personaliz; feed
+MLE404 | machine-learning llms-generative-ai compilers-interpreters computer-architecture software-performance | quantiz; distill; inference; compiler; mlir; tinygrad; efficient; sparse; compress
+MLE501 | machine-learning llms-generative-ai ai-data-other | research; reproduce; paper; karpathy; let's build; hinton; lecun; sutskever; from scratch
+DLR301 | machine-learning | neural network; backpropagation; autograd; micrograd; from scratch; gradient descent; perceptron; deep learning
+DLR302 | computer-vision-speech machine-learning university-lectures | computer vision; convolution; cnn; image; object detection; recognition; cs231n; yolo; segmentation
+DLR303 | llms-generative-ai machine-learning | transformer; attention; recurrent; rnn; lstm; sequence; language model; gpt; makemore
+DLR304 | machine-learning | training; optimiz; normalization; gradient; initialization; loss landscape; batch; deep learning; generaliz; grokking
+DLR305 | machine-learning computer-vision-speech llms-generative-ai creative-coding-generative-art animation-vfx | diffusion; generative; gan; autoencoder; image generation; deepfake; style transfer; sora; synthes
+DLR401 | llms-generative-ai machine-learning | gpt; large language model; llm; pretraining; fine-tun; rlhf; language model; tokeniz; chatgpt
+DLR402 | llms-generative-ai computer-vision-speech machine-learning robotics | multimodal; vision-language; image; speech; clip; video; audio; gemini
+DLR403 | machine-learning robotics ai-data-other | reinforcement learning; alphago; alphazero; reward; atari; q-learning; policy; self-play; openai five; bitter lesson
+DLR404 | machine-learning computer-architecture software-performance semiconductors-manufacturing | gpu; cuda; parallel; tpu; nvidia; accelerat; matrix multipl; tensor; cerebras; chip
+DLR501 | ai-safety-impact llms-generative-ai machine-learning neuroscience-brain | interpretab; reasoning; scaling; consciousness; understand; alignment; mechanistic; world model; intelligence
+AIE301 | llms-generative-ai machine-learning | llm; large language model; gpt; tokeniz; intro to; transformer; language model; how chatgpt
+AIE302 | llms-generative-ai | prompt; context; llm; gpt; how i use; chatgpt
+AIE303 | llms-generative-ai databases-storage algorithms-data-structures machine-learning | retrieval; rag; search; embedding; vector; full-text; nearest neighbor; index; memory
+AIE304 | llms-generative-ai ai-safety-impact ai-data-other | agent; tool; loop; autonomous; memory; claude; copilot
+AIE305 | llms-generative-ai ai-safety-impact machine-learning | evaluat; benchmark; test; hallucinat; reasoning; reliab; measure; capabilit
+AIE401 | llms-generative-ai distributed-systems software-architecture-design | multi-agent; agent; actor; orchestrat; mcp; protocol; swarm; simulation
+AIE402 | llms-generative-ai machine-learning | fine-tun; small model; lora; open source; llama; reproduce gpt; distill; local
+AIE403 | llms-generative-ai cloud-devops-sre machine-learning | cost; latency; inference; monitoring; hallucinat; observab; energy; serving
+AIE404 | llms-generative-ai ux-ui-design product-growth-marketing startups-entrepreneurship ai-data-other | ai; product; interface; user; assistant; startup; design
+AIE501 | ai-safety-impact llms-generative-ai ai-data-other | ai safety; alignment; agent; autonomous; mesa; goal; superintelligence; agi; corrigib; reward hacking; stop button
+FDE301 | startups-entrepreneurship management-leadership tech-company-stories software-practice-careers | customer; palantir; consult; do things that don't scale; sales; engineer; field
+FDE302 | startups-entrepreneurship product-growth-marketing ux-ui-design management-leadership | customer; talk to users; jobs to be done; requirement; user interview; discovery; mom test; product
+FDE303 | software-architecture-design web-development software-practice-careers databases-storage | integration; legacy; api; cobol; data format; parse; xml; json; enterprise
+FDE304 | llms-generative-ai ai-safety-impact tech-industry-business labor-work-wealth | enterprise; business; ai; deploy; work; automation; jobs
+FDE305 | science-method-communication education-learning software-practice-careers literature-writing | demo; presentation; how to speak; writing; teach; explain; communicat; start with why; talk
+FDE401 | databases-storage programming-language-design ai-data-other data-science-statistics | ontology; knowledge graph; semantic web; data model; prolog; graph database; schema; datomic; cyc
+FDE402 | testing-debugging-tools cloud-devops-sre linux-open-source-os | debug; troubleshoot; production; trace; root cause; bug; dtrace; gdb
+FDE403 | startups-entrepreneurship product-growth-marketing management-leadership tech-industry-business | pricing; sales; business model; negotiation; value; strategy; enterprise; positioning
+FDE404 | startups-entrepreneurship management-leadership software-practice-careers | customer; launch; project; ship; mvp; team; execution
+FDE501 | startups-entrepreneurship product-growth-marketing | founder; startup; product-market fit; bootstrapp; yc; how to start a startup; scale; lean startup
+EMB301 | embedded-diy-electronics electronics-circuits systems-programming-languages computer-architecture | microcontroller; arduino; embedded; firmware; avr; 6502; esp32; stm32; assembly; c programming; attiny; raspberry pi pico
+EMB302 | embedded-diy-electronics operating-systems space-exploration aviation | real-time; rtos; embedded; apollo; flight software; watchdog; spacecraft; scheduler
+EMB303 | electronics-circuits embedded-diy-electronics audio-video-engineering university-lectures | electronics; circuit; oscilloscope; capacitor; op amp; soldering; pcb; transmission line; analog; voltage; grounding; rs485
+EMB304 | embedded-diy-electronics networking-internet consumer-devices electronics-circuits | iot; radio; bluetooth; wifi; zigbee; lora; antenna; sdr; software defined radio; home automation; mqtt; smart home
+EMB305 | linux-open-source-os embedded-diy-electronics operating-systems hardware-other | embedded linux; raspberry pi; kernel; boot; linux; router; driver; open hardware
+EMB401 | machine-learning computer-vision-speech robotics embedded-diy-electronics | edge; tiny; embedded; analog; neuromorphic; camera; low power; on-device
+EMB402 | security-hacking embedded-diy-electronics consumer-devices automotive-ev repair-teardown | firmware; iot; hardware hacking; reverse engineering; car; console; smart; bootloader; chip; sim; hard drive
+EMB403 | robotics self-driving-cars computer-vision-speech | robot; ros; boston dynamics; slam; control; walking; manipulation; kalman; drone; inverse kinematics; path planning
+EMB404 | computer-architecture semiconductors-manufacturing electronics-circuits hardware-other | fpga; verilog; chip design; hdl; asic; risc-v; rtl; silicon; lithography; open source hardware; mill
+EMB501 | robotics self-driving-cars ai-data-other | autonomous; robot; tesla; self-driving; waymo; humanoid; world model; drone; darpa
+QAE301 | testing-debugging-tools software-practice-careers software-architecture-design | testing; test; tdd; unit test; bugs; quality; mutation; test-driven
+QAE302 | testing-debugging-tools web-development | automat; test; integration test; end-to-end; ui; browser; simulation
+QAE303 | software-performance databases-storage distributed-systems testing-debugging-tools | latency; benchmark; load; performance; percentile; coordinated omission; measure; profil
+QAE304 | testing-debugging-tools cloud-devops-sre software-practice-careers | continuous; flaky; build; simulation testing; deterministic; ci; tests; deploy
+QAE305 | testing-debugging-tools web-development consumer-devices | browser; mobile; compatib; responsive; cross-platform; accessibility; device
+QAE401 | testing-debugging-tools llms-generative-ai ai-data-other | ai; generat; automat; agent; llm; synthesis
+QAE402 | llms-generative-ai ai-safety-impact machine-learning testing-debugging-tools | evaluat; benchmark; reliab; adversarial; hallucinat; specification gaming; bias
+QAE403 | security-hacking ux-ui-design web-development testing-debugging-tools | accessib; screen reader; security; fuzz; blind; web security; color blind
+QAE404 | management-leadership software-practice-careers manufacturing-industry testing-debugging-tools | quality; deming; toyota; lean; metrics; culture; craftsmanship; zero defects
+QAE501 | testing-debugging-tools logic-formal-methods functional-programming | property-based; quickcheck; fuzz; hypothesis; model checking; tla+; verification; simulation testing; proof
+NET301 | networking-internet hardware-other | routing; ethernet; bgp; switch; ip address; protocol; packet; network; spanning tree
+NET302 | operating-systems history-of-computing software-other cloud-devops-sre | windows; active directory; dave cutler; microsoft; enterprise; windows nt; server
+NET303 | networking-internet cloud-devops-sre scripting-languages | automat; software-defined; network; api; configuration; python
+NET304 | networking-internet electronics-circuits hardware-other | wifi; wi-fi; wireless; antenna; radio; mesh; spectrum; mimo; cable
+NET305 | cloud-devops-sre management-leadership software-practice-careers | operations; incident; service; support; on-call; sysadmin; checklist; process
+NET401 | cloud-devops-sre networking-internet hardware-other computer-architecture | data center; datacenter; server; rack; cooling; oxide; storage; mainframe; power; hyperscale
+NET402 | security-hacking networking-internet cryptography | network; firewall; dns; bgp; vpn; wireguard; tls; ddos; tor; ipsec
+NET403 | networking-internet cloud-devops-sre ai-data-other | software-defined; intent; automat; network; congestion; telemetry; bufferbloat
+NET404 | tech-industry-business management-leadership cloud-devops-sre software-architecture-design | enterprise; migration; mainframe; legacy; strategy; architecture; conway
+NET501 | networking-internet space-exploration information-theory hardware-other | 5g; satellite; starlink; undersea; submarine; fiber; programmable; quic; optical; deep space network; spectrum
+OV01A | security-hacking cloud-devops-sre | cloud; aws; breach; detection; capital one; attack; monitoring
+OV01B | security-hacking cloud-devops-sre linux-open-source-os operating-systems | container; docker; kubernetes; namespace; sandbox; jail; isolation; gvisor; seccomp
+OV02A | cloud-devops-sre software-architecture-design distributed-systems | cloud; microservices; twelve; kubernetes; container; go; resilience; netflix
+OV02B | cloud-devops-sre distributed-systems software-architecture-design | serverless; event; lambda; queue; event-driven; workflow
+OV03A | security-hacking software-practice-careers linux-open-source-os testing-debugging-tools | supply chain; trusting trust; reproducible; backdoor; xz; dependency; npm; signing; bootstrapp
+OV03B | cloud-devops-sre security-hacking logic-formal-methods | policy; ci; secure; deploy; pipeline; secrets; compliance
+OV04A | machine-learning cloud-devops-sre data-science-statistics | platform; production; infrastructure; pipeline; training; machine learning system; feature
+OV04B | llms-generative-ai cloud-devops-sre machine-learning | inference; serving; llm; cost; gpu; scaling; deploy
+OV05A | security-hacking llms-generative-ai ai-safety-impact | prompt injection; llm; agent; jailbreak; security; attack; adversarial
+OV05B | ai-safety-impact philosophy-ethics | ai safety; alignment; existential; governance; superintelligence; ethics; risk; regulation; robert miles
+OV06A | databases-storage distributed-systems data-science-statistics cloud-devops-sre | data platform; kafka; warehouse; data; pipeline; lake; analytics
+OV06B | data-visualization databases-storage data-science-statistics llms-generative-ai | dashboard; analytics; sql; semantic; notebook; business intelligence; query
+OV07A | privacy-surveillance cryptography | differential privacy; homomorphic; zero knowledge; zero-knowledge; privacy; encryption; anonym; tor; multi-party; fingerprint
+OV07B | privacy-surveillance law-policing-justice free-speech-censorship | gdpr; data protection; privacy law; consent; surveillance; data broker; snowden; aadhaar; regulation
+OV08A | llms-generative-ai web-development startups-entrepreneurship | ai; ship; product; app; build; prototype; llm
+OV08B | product-growth-marketing startups-entrepreneurship | growth; retention; analytics; pricing; users; viral; metrics
+OV09A | machine-learning computer-vision-speech embedded-diy-electronics robotics | edge; on-device; camera; real-time; jetson; tiny; raspberry pi; object detection
+OV09B | security-hacking embedded-diy-electronics consumer-devices | iot; firmware; update; smart; botnet; mirai; device; camera
+OV10A | tech-industry-business investing-personal-finance distributed-systems databases-storage | payment; bank; credit card; ledger; money; swift; visa; financial system; tigerbeetle; upi
+OV10B | security-hacking investing-personal-finance data-science-statistics law-policing-justice | fraud; scam; credit card; risk; money laundering; skimmer; scammer; counterfeit
+OV11A | ai-data-other machine-learning biology-biotech data-science-statistics | alphafold; protein; scientific; physics-informed; simulation; julia; differential equation; ai for science; discovery
+OV11B | science-method-communication scripting-languages data-science-statistics | reproducib; scientific software; jupyter; research software; julia; fortran; numerical; scientific computing; climate model
+OV12A | llms-generative-ai cloud-devops-sre distributed-systems operating-systems | sandbox; agent; durable; workflow; isolation; firecracker; microvm; erlang
+OV12B | llms-generative-ai ai-safety-impact testing-debugging-tools | evaluat; agent; benchmark; reliab; simulation; reward; test

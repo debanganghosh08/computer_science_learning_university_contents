@@ -12,6 +12,7 @@ The courses teach; the library is what you look things up in. Nothing here is a 
 |---|---|---|
 | [certifications_map.md](certifications_map.md) | Which certifications are worth money and time for which role family, which are not, what they actually cost, what the free study route is, and where a certification is no substitute for a portfolio | Before you pay for any exam; when a job advert lists one; when an employer offers a training budget |
 | [free_resource_index.md](free_resource_index.md) | The consolidated list of genuinely free learning resources: open textbooks, official documentation, open courseware, standards and RFCs, papers, public datasets, practice platforms, free tiers and student programmes | When you need the primary text or the official document for a subject, or when money is the constraint |
+| [video_library/](video_library/README.md) | 3,743 talks, lectures and demos about computing that developers keep recommending, sorted by topic and matched to 256 of the 257 courses | When you want to see an idea explained by the person who built it, or need a second explanation beside a course |
 | `glossary.md` | A glossary of the terms the curriculum uses, with the definition a working engineer would give | Not written yet |
 | `reading_lists.md` | Per-field reading lists beyond the per-course resources: the books and papers that make someone deep in a field | Not written yet |
 
@@ -25,6 +26,7 @@ Until the glossary exists, every course README defines its terms on first use, w
 | "What should I learn in this subject, in what order?" | The course README in [Year 1](../01_year_1_foundations/README.md), [Year 2](../02_year_2_core_computer_science/README.md) or your [major](../03_majors/) |
 | "Which resource should I use for it?" | This library's [free resource index](free_resource_index.md), then the course's own resources section |
 | "Is this role growing, and what does AI automate in it?" | [Market map](../06_career_and_market_readiness/01_market_map/README.md) and the [AI impact matrix](../06_career_and_market_readiness/01_market_map/ai_impact_matrix.md) |
+| "What should I watch alongside this course?" | The [video library](video_library/README.md), which has a watch list per course |
 | "Should I buy a certification?" | This library's [certifications map](certifications_map.md) |
 | "How do I get hired, and with what evidence?" | [`06_career_and_market_readiness/`](../06_career_and_market_readiness/README.md) |
 | "How do I stay employable in ten years?" | [Staying future-proof](../06_career_and_market_readiness/09_staying_future_proof/README.md) |
