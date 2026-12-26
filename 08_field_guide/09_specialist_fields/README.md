@@ -4,7 +4,7 @@
 
 | Page | In one line | Full courses |
 |---|---|---|
-| Embedded systems and IoT | Not written yet | [EMB301](../../03_majors/embedded_systems_iot/year_3/EMB301_microcontrollers_and_embedded_c/README.md) [EMB302](../../03_majors/embedded_systems_iot/year_3/EMB302_real_time_operating_systems/README.md) [EMB304](../../03_majors/embedded_systems_iot/year_3/EMB304_iot_protocols_and_cloud_connectivity/README.md) |
+| [Embedded systems and IoT](embedded_and_iot.md) | Programming small computers that are built into things, and connecting those things to a network. | [EMB301](../../03_majors/embedded_systems_iot/year_3/EMB301_microcontrollers_and_embedded_c/README.md) [EMB302](../../03_majors/embedded_systems_iot/year_3/EMB302_real_time_operating_systems/README.md) [EMB304](../../03_majors/embedded_systems_iot/year_3/EMB304_iot_protocols_and_cloud_connectivity/README.md) |
 | Robotics and autonomous systems | Not written yet | [EMB403](../../03_majors/embedded_systems_iot/year_4/EMB403_robotics_software_with_ros_2/README.md) [EMB501](../../03_majors/embedded_systems_iot/year_5/EMB501_frontier_seminar_autonomous_systems_and_physical/README.md) |
 | Computer graphics | Not written yet | [CSG304](../../03_majors/computer_science_general/year_3/CSG304_computer_graphics/README.md) [FE402](../../03_majors/frontend_engineering/year_4/FE402_advanced_ui_animation_graphics_webgl_and_webgpu/README.md) |
 | Quantum computing | Not written yet | [CSG403](../../03_majors/computer_science_general/year_4/CSG403_quantum_computing_for_computer_scientists/README.md) |
