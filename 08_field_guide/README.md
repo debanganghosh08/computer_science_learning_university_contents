@@ -43,14 +43,14 @@ Sections 1 to 4 are for everyone. After that, follow your field and read [Securi
 | [History and hardware](01_history_and_hardware/README.md) | 9 of 9 | Where computers came from and what the machine is really doing. |
 | [Programming](02_programming/README.md) | 14 of 14 | How code runs, the main languages, and the daily tools of the craft. |
 | [Computer science core](03_cs_core/README.md) | 16 of 16 | The ideas that outlive every framework. |
-| [Software engineering](04_software_engineering/README.md) | 12 of 16 | Designing, building, testing and shipping with other people. |
-| [Cloud and operations](05_cloud_and_operations/README.md) | 15 of 17 | Containers, Kubernetes, infrastructure, monitoring and reliability. |
+| [Software engineering](04_software_engineering/README.md) | 15 of 16 | Designing, building, testing and shipping with other people. |
+| [Cloud and operations](05_cloud_and_operations/README.md) | 17 of 17 | Containers, Kubernetes, infrastructure, monitoring and reliability. |
 | [Data](06_data/README.md) | 13 of 13 | Analysis, statistics, experiments and data engineering. |
-| [AI and machine learning](07_ai_and_machine_learning/README.md) | 19 of 22 | From linear regression to agents, and running them in production. |
+| [AI and machine learning](07_ai_and_machine_learning/README.md) | 20 of 22 | From linear regression to agents, and running them in production. |
 | [Security](08_security/README.md) | 12 of 12 | Defence, professional testing with permission, and the law around both. |
 | [Specialist fields](09_specialist_fields/README.md) | 0 of 7 | Embedded, robotics, graphics, quantum, ledgers, games and payments. |
 
-110 of 126 pages written.
+116 of 126 pages written.
 <!-- index:end -->
 
 ## How pages are checked
