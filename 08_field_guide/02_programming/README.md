@@ -4,7 +4,7 @@
 
 | Page | In one line | Full courses |
 |---|---|---|
-| How code runs: compilers, interpreters and JITs | Not written yet | [CS216](../../02_year_2_core_computer_science/semester_4/CS216_programming_languages_compilers_and_interpreters/README.md) [CSG302](../../03_majors/computer_science_general/year_3/CSG302_compiler_construction/README.md) |
+| [How code runs: compilers, interpreters and JITs](how_code_runs.md) | The path from the text you type to the instructions a processor executes, and why that path decides how fast your program starts and runs. | [CS216](../../02_year_2_core_computer_science/semester_4/CS216_programming_languages_compilers_and_interpreters/README.md) [CSG302](../../03_majors/computer_science_general/year_3/CSG302_compiler_construction/README.md) |
 | Memory management: stack, heap, garbage collection and ownership | Not written yet | [CS202](../../02_year_2_core_computer_science/semester_3/CS202_computer_architecture_and_systems_programming/README.md) [SWE303](../../03_majors/software_engineering/year_3/SWE303_programming_languages_in_practice_go_rust/README.md) |
 | Type systems | Not written yet | [CSG404](../../03_majors/computer_science_general/year_4/CSG404_programming_language_theory_and_type_systems/README.md) [FND111](../../01_year_1_foundations/semester_2/FND111_programming_ii_object_oriented_and_typed/README.md) |
 | Programming paradigms: imperative, object-oriented, functional, declarative | Not written yet | [FND111](../../01_year_1_foundations/semester_2/FND111_programming_ii_object_oriented_and_typed/README.md) [CS216](../../02_year_2_core_computer_science/semester_4/CS216_programming_languages_compilers_and_interpreters/README.md) |
