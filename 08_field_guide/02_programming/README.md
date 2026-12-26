@@ -1,0 +1,20 @@
+# Programming
+
+[Field guide](../README.md) · How code runs, the main languages, and the daily tools of the craft.
+
+| Page | In one line | Full courses |
+|---|---|---|
+| How code runs: compilers, interpreters and JITs | Not written yet | [CS216](../../02_year_2_core_computer_science/semester_4/CS216_programming_languages_compilers_and_interpreters/README.md) [CSG302](../../03_majors/computer_science_general/year_3/CSG302_compiler_construction/README.md) |
+| Memory management: stack, heap, garbage collection and ownership | Not written yet | [CS202](../../02_year_2_core_computer_science/semester_3/CS202_computer_architecture_and_systems_programming/README.md) [SWE303](../../03_majors/software_engineering/year_3/SWE303_programming_languages_in_practice_go_rust/README.md) |
+| Type systems | Not written yet | [CSG404](../../03_majors/computer_science_general/year_4/CSG404_programming_language_theory_and_type_systems/README.md) [FND111](../../01_year_1_foundations/semester_2/FND111_programming_ii_object_oriented_and_typed/README.md) |
+| Programming paradigms: imperative, object-oriented, functional, declarative | Not written yet | [FND111](../../01_year_1_foundations/semester_2/FND111_programming_ii_object_oriented_and_typed/README.md) [CS216](../../02_year_2_core_computer_science/semester_4/CS216_programming_languages_compilers_and_interpreters/README.md) |
+| Concurrency, parallelism and async | Not written yet | [SWE305](../../03_majors/software_engineering/year_3/SWE305_concurrency_and_performance_engineering/README.md) [CS203](../../02_year_2_core_computer_science/semester_3/CS203_operating_systems/README.md) |
+| Python for professionals | Not written yet | [FND101](../../01_year_1_foundations/semester_1/FND101_programming_i_computational_thinking_with_python/README.md) [DSC303](../../03_majors/data_science/year_3/DSC303_data_wrangling_at_scale_pandas_polars_and_spark/README.md) |
+| JavaScript and TypeScript for professionals | Not written yet | [FE301](../../03_majors/frontend_engineering/year_3/FE301_modern_javascript_and_typescript_in_depth/README.md) [FND114](../../01_year_1_foundations/semester_2/FND114_web_foundations_http_html_css_and_javascript/README.md) |
+| C and working close to the machine | Not written yet | [CS202](../../02_year_2_core_computer_science/semester_3/CS202_computer_architecture_and_systems_programming/README.md) [EMB301](../../03_majors/embedded_systems_iot/year_3/EMB301_microcontrollers_and_embedded_c/README.md) |
+| Rust and Go: two modern systems languages | Not written yet | [SWE303](../../03_majors/software_engineering/year_3/SWE303_programming_languages_in_practice_go_rust/README.md) |
+| Java, Kotlin and the JVM | Not written yet | [FND111](../../01_year_1_foundations/semester_2/FND111_programming_ii_object_oriented_and_typed/README.md) [SWE303](../../03_majors/software_engineering/year_3/SWE303_programming_languages_in_practice_go_rust/README.md) [MOB301](../../03_majors/mobile_engineering/year_3/MOB301_android_with_kotlin_and_jetpack_compose/README.md) |
+| Git from the inside | Not written yet | [FND104](../../01_year_1_foundations/semester_1/FND104_the_developers_toolkit_linux_shell_git/README.md) |
+| Linux and the shell | Not written yet | [FND104](../../01_year_1_foundations/semester_1/FND104_the_developers_toolkit_linux_shell_git/README.md) [OPS302](../../03_majors/devops_sre_platform_engineering/year_3/OPS302_linux_systems_administration_in_depth/README.md) |
+| Debugging as a method | Not written yet | [FND101](../../01_year_1_foundations/semester_1/FND101_programming_i_computational_thinking_with_python/README.md) [FDE402](../../03_majors/forward_deployed_engineering/year_4/FDE402_debugging_and_operating_in_customer_environments/README.md) |
+| Readable code and refactoring | Not written yet | [SWE302](../../03_majors/software_engineering/year_3/SWE302_low_level_design_and_clean_code_at_scale/README.md) [SWE402](../../03_majors/software_engineering/year_4/SWE402_legacy_modernization_and_refactoring_with_ai/README.md) |

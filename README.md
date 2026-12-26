@@ -7,7 +7,8 @@
 1. **Read** [`00_start_here/`](00_start_here/README.md): a 15-minute guide to how this works and where you begin.
 2. **Year 1 first, for everyone:** open [`01_year_1_foundations/`](01_year_1_foundations/README.md) and begin with course **FND101, Programming I (Python)**. Already know some of it? Take the [placement check](00_start_here/05_placement_check.md) to skip ahead.
 3. **Then pick a major:** Year 2 is common to all; from Year 3 you follow one of 20 majors in [`03_majors/`](03_majors/). Not sure which? Read [choose your major](00_start_here/02_choose_your_major.md).
-4. **Lost?** [`CATALOG.md`](CATALOG.md) lists every course in order; [`STATUS.md`](STATUS.md) shows what is written.
+4. **Want one topic, not a whole course?** The [`08_field_guide/`](08_field_guide/README.md) explains a topic in about half an hour, from the history of computing to Kubernetes, statistics, security and AI agents.
+5. **Lost?** [`CATALOG.md`](CATALOG.md) lists every course in order; [`STATUS.md`](STATUS.md) shows what is written.
 
 **What is in it today:** 257 course syllabi, each with weekly plans, labs and three projects. Full lesson notes (`chapters/`) are not written yet.
 
@@ -35,6 +36,7 @@ AI now writes a large share of everyday code, answers first-line support tickets
 05_shared_years_3_to_5/             ethics and law, career labs, industry co-op, research methods, thesis, career launch
 06_career_and_market_readiness/     market map, DSA for hiring, system design, AI-driven interviews, industry projects, portfolio, founder path
 07_library/                         video library (3,743 talks matched to courses), free resource index, certifications map
+08_field_guide/                     one page per topic: how it works, code, diagrams, practice, what strong engineers know
 docs/CONTENT_STANDARD.md            how every page is written (templates and quality bar)
 catalog.json                        the source of truth for every course code, title, semester and prerequisite
 ```

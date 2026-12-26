@@ -151,6 +151,12 @@ Each major's README is its learning path:
 
 Why the overlap exists (the real job it maps to), the courses it is composed of, the two overlap courses (full syllabi in the same folder), a capstone, and the roles it leads to.
 
-## 10. Keeping it current
+## 10. Template D: field guide page (`08_field_guide/<section>/<page>.md`)
 
-Facts about tools, markets and laws change. When you update a fact, update its source and the `_Last reviewed_` line. Run `python tools/build_indexes.py` after adding or renaming course files: it rebuilds [`CATALOG.md`](../CATALOG.md) and [`STATUS.md`](../STATUS.md).
+A field guide page teaches one topic in about half an hour. The list of pages is `08_field_guide/guide_map.txt`; the model to follow is [Hypothesis testing](../08_field_guide/06_data/hypothesis_testing.md). Every page has, in this order: a one-line definition as a quote; the level table; then the sections *What it is and why it exists*, *How it works* (with at least one Mermaid diagram), *Worked example*, *Where it is used*, *Choices and trade-offs*, *Common mistakes*, *What strong engineers know*, *Practice* (three tasks, each with "Done when"), *Check yourself* (five questions with answers in `<details>`), *Watch and read*, *Sources*; then the review line.
+
+Code that prints something is followed by `Output:` and a `text` block with the real output. `python tools/check_field_guide.py` runs it and compares. Never write an output you did not get by running the code.
+
+## 11. Keeping it current
+
+Facts about tools, markets and laws change. When you update a fact, update its source and the `_Last reviewed_` line. Run `python tools/build_field_guide.py` after adding a field guide page, and `python tools/check_links.py` after any change. Run `python tools/build_indexes.py` after adding or renaming course files: it rebuilds [`CATALOG.md`](../CATALOG.md) and [`STATUS.md`](../STATUS.md).
